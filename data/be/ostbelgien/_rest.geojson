@@ -12,8 +12,12 @@
       },
       "properties": {
         "id": "tk_obe_osm_n11226528758",
-        "name": "Drink Boulanger",
-        "address": {},
+        "name": "DB Drink Boulanger",
+        "address": {
+          "street": "Avenue René Lange",
+          "number": "114",
+          "city": "Theux"
+        },
         "sources": [
           {
             "type": "osm",
@@ -26,24 +30,32 @@
           }
         ],
         "created": "2026-05-29",
-        "updated": "2026-11-09",
+        "updated": "2026-11-30",
+        "hours": {
+          "raw": "Tu 09:30-18:00; Th 09:30-18:00; Fr 09:30-18:00; We 09:30-18:00; Mo 13:30-18:00; Sa 09:30-18:00"
+        },
+        "payment": {
+          "cash": "unknown",
+          "cards": "yes",
+          "contactless": "yes",
+          "girocard": "yes"
+        },
+        "tags": [
+          "barrierefrei"
+        ],
         "sources_by_field": {
           "name": "osm",
+          "address.street": "osm",
+          "address.number": "osm",
+          "address.city": "osm",
           "hours": "google",
+          "payment.cash": "osm",
           "payment.cards": "google",
           "payment.contactless": "google",
           "payment.girocard": "google"
         },
         "apple_id_attempted": "2026-10-03",
-        "google_attempted": "2026-05-29",
-        "hours": {
-          "raw": "Tu 09:30-18:00; Th 09:30-18:00; Fr 09:30-18:00; We 09:30-18:00; Mo 13:30-18:00; Sa 09:30-18:00"
-        },
-        "payment": {
-          "cards": "yes",
-          "contactless": "yes",
-          "girocard": "yes"
-        }
+        "google_attempted": "2026-05-29"
       }
     },
     {
@@ -71,7 +83,7 @@
           }
         ],
         "created": "2026-05-29",
-        "updated": "2026-11-09",
+        "updated": "2026-11-30",
         "sources_by_field": {
           "name": "osm",
           "hours": "apple",
@@ -116,7 +128,7 @@
           }
         ],
         "created": "2026-05-29",
-        "updated": "2026-11-09",
+        "updated": "2026-11-30",
         "sources_by_field": {
           "name": "osm",
           "address.street": "osm",
@@ -159,7 +171,7 @@
           }
         ],
         "created": "2026-05-29",
-        "updated": "2026-11-09",
+        "updated": "2026-11-30",
         "sources_by_field": {
           "name": "osm",
           "address.street": "osm",
@@ -199,7 +211,7 @@
           }
         ],
         "created": "2026-05-29",
-        "updated": "2026-11-09",
+        "updated": "2026-11-30",
         "sources_by_field": {
           "name": "osm",
           "address.street": "osm",
@@ -247,7 +259,7 @@
           }
         ],
         "created": "2026-05-29",
-        "updated": "2026-11-09",
+        "updated": "2026-11-30",
         "sources_by_field": {
           "name": "osm",
           "address.street": "osm",
@@ -280,7 +292,7 @@
           }
         ],
         "created": "2026-05-29",
-        "updated": "2026-11-09",
+        "updated": "2026-11-30",
         "sources_by_field": {
           "name": "osm"
         },
@@ -310,7 +322,7 @@
           }
         ],
         "created": "2026-05-29",
-        "updated": "2026-11-09",
+        "updated": "2026-11-30",
         "sources_by_field": {
           "name": "osm"
         },
@@ -340,7 +352,7 @@
           }
         ],
         "created": "2026-05-29",
-        "updated": "2026-11-09",
+        "updated": "2026-11-30",
         "sources_by_field": {
           "name": "osm"
         },
@@ -374,7 +386,7 @@
           }
         ],
         "created": "2026-05-29",
-        "updated": "2026-11-09",
+        "updated": "2026-11-30",
         "hours": {
           "raw": "Mo-Fr 10:00-18:00, Sa 09:00-13:00"
         },
