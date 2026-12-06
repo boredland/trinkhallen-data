@@ -30,8 +30,8 @@
         "created": "2026-05-19",
         "updated": "2026-05-19",
         "payment_attempted": "2026-05-22",
-        "apple_id_attempted": "2026-10-28",
-        "google_attempted": "2026-10-28",
+        "apple_id_attempted": "2026-12-06",
+        "google_attempted": "2026-12-06",
         "sources_by_field": {
           "name": "hopfenstop",
           "description": "hopfenstop",
@@ -88,7 +88,7 @@
           "hours": "google",
           "payment.cards": "google"
         },
-        "apple_id_attempted": "2026-10-28",
+        "apple_id_attempted": "2026-12-06",
         "google_attempted": "2026-07-01",
         "hours": {
           "raw": "Tu 08:00-01:00; Th 08:00-01:00; Fr 08:00-02:00; We 08:00-01:00; Mo 08:00-01:00; Sa 08:00-02:00; Su 08:00-01:00"
@@ -142,7 +142,7 @@
           "address.city": "osm",
           "hours": "osm"
         },
-        "apple_id_attempted": "2026-10-28",
+        "apple_id_attempted": "2026-12-06",
         "payment": {
           "cards": "no",
           "contactless": "yes",
@@ -192,7 +192,7 @@
           "hours": "google",
           "payment.cards": "google"
         },
-        "apple_id_attempted": "2026-10-28",
+        "apple_id_attempted": "2026-12-06",
         "google_attempted": "2026-07-01",
         "hours": {
           "raw": "Tu 05:30-21:00; Th 05:30-21:00; Fr 05:30-21:00; We 05:30-21:00; Mo 05:30-21:00; Sa 07:00-21:00; Su 07:00-21:00"
@@ -230,10 +230,14 @@
           {
             "type": "gmaps",
             "id": "ChIJFwmANBhXrEcRWxt86FpgXMs"
+          },
+          {
+            "type": "apple",
+            "id": "13483494383558123378"
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-11-30",
+        "updated": "2026-12-06",
         "tags": [
           "barrierefrei"
         ],
@@ -244,14 +248,19 @@
           "address.postalcode": "osm",
           "address.city": "osm",
           "address.district": "osm",
-          "hours": "google"
+          "hours": "google",
+          "payment.cards": "apple",
+          "payment.contactless": "apple"
         },
-        "apple_id_attempted": "2026-10-28",
         "google_attempted": "2026-10-28",
         "hours": {
           "raw": "Tu 10:00-22:00; Th 10:00-22:00; Fr 10:00-22:00; We 10:00-22:00; Mo 10:00-22:00; Sa 10:00-22:00; Su 10:00-22:00"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "apple_attempted": "2026-12-06"
       }
     },
     {
@@ -298,7 +307,7 @@
           "address.district": "osm",
           "hours": "osm"
         },
-        "apple_id_attempted": "2026-10-28",
+        "apple_id_attempted": "2026-12-06",
         "payment": {
           "cards": "no",
           "contactless": "yes",
@@ -404,7 +413,7 @@
           "name": "osm",
           "hours": "osm"
         },
-        "apple_id_attempted": "2026-10-28",
+        "apple_id_attempted": "2026-12-06",
         "payment": {
           "cards": "yes",
           "girocard": "yes"
@@ -435,19 +444,29 @@
             "type": "osm",
             "id": "node/10110762851",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJ2T4w4upRrEcRHXuGz-PmJj4"
           }
         ],
         "created": "2026-11-16",
-        "updated": "2026-11-30",
+        "updated": "2026-12-06",
         "sources_by_field": {
           "name": "osm",
           "address.street": "osm",
           "address.number": "osm",
           "address.postalcode": "osm",
           "address.city": "osm",
-          "address.district": "osm"
+          "address.district": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2026-12-06",
+        "hours": {
+          "raw": "Tu 10:00-22:00; Th 10:00-22:00; Fr 10:00-00:00; We 10:00-22:00; Mo 10:00-22:00; Sa 10:00-00:00; Su 14:00-22:00"
+        },
+        "google_attempted": "2026-12-06"
       }
     },
     {
@@ -478,8 +497,8 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "apple_id_attempted": "2026-10-28",
-        "google_attempted": "2026-10-28",
+        "apple_id_attempted": "2026-12-06",
+        "google_attempted": "2026-12-06",
         "payment": {}
       }
     },
@@ -525,7 +544,7 @@
           "payment.contactless": "osm",
           "payment.girocard": "osm"
         },
-        "apple_id_attempted": "2026-10-28"
+        "apple_id_attempted": "2026-12-06"
       }
     }
   ]
