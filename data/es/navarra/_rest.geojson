@@ -26,7 +26,7 @@
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "sources_by_field": {
           "name": "osm"
         },
@@ -69,7 +69,7 @@
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "sources_by_field": {
           "name": "osm",
           "address.street": "osm",
@@ -115,19 +115,19 @@
           }
         ],
         "created": "2026-10-26",
-        "updated": "2026-10-31",
+        "updated": "2026-12-07",
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
           "payment.cards": "apple",
           "payment.contactless": "apple"
         },
+        "apple_attempted": "2026-10-31",
+        "google_attempted": "2026-10-31",
         "payment": {
           "cards": "yes",
           "contactless": "yes"
-        },
-        "apple_attempted": "2026-10-31",
-        "google_attempted": "2026-10-31"
+        }
       }
     },
     {
@@ -155,22 +155,22 @@
           }
         ],
         "created": "2026-10-26",
-        "updated": "2026-10-31",
+        "updated": "2026-12-07",
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
+          "hours": "apple",
           "payment.cards": "apple",
-          "payment.contactless": "apple",
-          "hours": "apple"
+          "payment.contactless": "apple"
+        },
+        "apple_attempted": "2026-10-31",
+        "hours": {
+          "raw": "Mo-Su 10:00-22:00"
         },
         "payment": {
           "cards": "yes",
           "contactless": "yes"
-        },
-        "hours": {
-          "raw": "Mo-Su 10:00-22:00"
-        },
-        "apple_attempted": "2026-10-31"
+        }
       }
     },
     {
@@ -198,13 +198,14 @@
           }
         ],
         "created": "2026-10-26",
-        "updated": "2026-10-26",
+        "updated": "2026-12-07",
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm"
         },
         "apple_id_attempted": "2026-10-31",
-        "google_attempted": "2026-10-31"
+        "google_attempted": "2026-10-31",
+        "payment": {}
       }
     },
     {
@@ -232,13 +233,14 @@
           }
         ],
         "created": "2026-10-26",
-        "updated": "2026-10-26",
+        "updated": "2026-12-07",
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm"
         },
         "apple_id_attempted": "2026-10-31",
-        "google_attempted": "2026-10-31"
+        "google_attempted": "2026-10-31",
+        "payment": {}
       }
     },
     {
@@ -271,7 +273,7 @@
           }
         ],
         "created": "2026-10-26",
-        "updated": "2026-10-31",
+        "updated": "2026-12-07",
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
@@ -282,10 +284,11 @@
           "hours": "google"
         },
         "apple_id_attempted": "2026-10-31",
+        "google_attempted": "2026-10-31",
         "hours": {
           "raw": "Tu 10:00-13:50,17:00-20:30; Th 10:00-13:50,17:00-20:30; Fr 10:00-13:50,17:00-20:30; We 10:00-13:50,17:00-20:30; Sa 10:00-14:00,17:00-20:00; Su 10:00-14:00"
         },
-        "google_attempted": "2026-10-31"
+        "payment": {}
       }
     },
     {
@@ -318,7 +321,7 @@
           }
         ],
         "created": "2026-10-26",
-        "updated": "2026-10-31",
+        "updated": "2026-12-07",
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
@@ -326,18 +329,18 @@
           "address.number": "osm",
           "address.postalcode": "osm",
           "address.city": "osm",
+          "hours": "apple",
           "payment.cards": "apple",
-          "payment.contactless": "apple",
-          "hours": "apple"
+          "payment.contactless": "apple"
+        },
+        "apple_attempted": "2026-10-31",
+        "hours": {
+          "raw": "Su 11:00-22:00; Tu-Sa 10:30-22:00"
         },
         "payment": {
           "cards": "yes",
           "contactless": "yes"
-        },
-        "hours": {
-          "raw": "Su 11:00-22:00; Tu-Sa 10:30-22:00"
-        },
-        "apple_attempted": "2026-10-31"
+        }
       }
     },
     {
@@ -365,17 +368,18 @@
           }
         ],
         "created": "2026-10-26",
-        "updated": "2026-10-31",
+        "updated": "2026-12-07",
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
           "hours": "google"
         },
         "apple_id_attempted": "2026-10-31",
+        "google_attempted": "2026-10-31",
         "hours": {
           "raw": "Tu 09:00-19:00; Th 09:00-19:00; Fr 09:00-19:00; We 09:00-19:00; Mo 09:00-19:00; Sa 09:00-13:30"
         },
-        "google_attempted": "2026-10-31"
+        "payment": {}
       }
     },
     {
@@ -403,7 +407,7 @@
           }
         ],
         "created": "2026-10-26",
-        "updated": "2026-10-26",
+        "updated": "2026-12-07",
         "hours": {
           "raw": "Mo-Su ??:??-14:00"
         },
@@ -413,7 +417,8 @@
           "hours": "osm"
         },
         "apple_id_attempted": "2026-10-31",
-        "google_attempted": "2026-10-31"
+        "google_attempted": "2026-10-31",
+        "payment": {}
       }
     },
     {
@@ -482,7 +487,7 @@
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "sources_by_field": {
           "name": "osm",
           "address.street": "osm",
@@ -522,7 +527,7 @@
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "hours": {
           "raw": "Tu 07:00-14:00; Th 07:00-14:00; Fr 07:00-23:00; We 07:00-14:00; Mo 07:00-14:00; Sa 07:00-15:00; Su 07:00-15:00"
         },
@@ -560,7 +565,7 @@
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "sources_by_field": {
           "name": "osm"
         },
@@ -598,7 +603,7 @@
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "sources_by_field": {
           "name": "osm",
           "payment.cards": "apple",
@@ -637,25 +642,25 @@
           }
         ],
         "created": "2026-10-26",
-        "updated": "2026-10-31",
+        "updated": "2026-12-07",
         "tags": [
           "barrierefrei"
         ],
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
+          "hours": "apple",
           "payment.cards": "apple",
-          "payment.contactless": "apple",
-          "hours": "apple"
+          "payment.contactless": "apple"
+        },
+        "apple_attempted": "2026-10-31",
+        "hours": {
+          "raw": "Mo-Su 10:00-23:00"
         },
         "payment": {
           "cards": "yes",
           "contactless": "yes"
-        },
-        "hours": {
-          "raw": "Mo-Su 10:00-23:00"
-        },
-        "apple_attempted": "2026-10-31"
+        }
       }
     },
     {
@@ -683,7 +688,7 @@
           }
         ],
         "created": "2026-10-26",
-        "updated": "2026-10-31",
+        "updated": "2026-12-07",
         "hours": {
           "raw": "Mo-Su 10:00-16:00,17:30-23:00"
         },
@@ -694,11 +699,11 @@
           "payment.cards": "apple",
           "payment.contactless": "apple"
         },
+        "apple_attempted": "2026-10-31",
         "payment": {
           "cards": "yes",
           "contactless": "yes"
-        },
-        "apple_attempted": "2026-10-31"
+        }
       }
     },
     {
@@ -726,17 +731,18 @@
           }
         ],
         "created": "2026-10-26",
-        "updated": "2026-10-31",
+        "updated": "2026-12-07",
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
           "hours": "google"
         },
         "apple_id_attempted": "2026-10-31",
+        "google_attempted": "2026-10-31",
         "hours": {
           "raw": "Tu 09:00-14:00,17:00-20:00; Th 09:00-14:00,17:00-20:00; Fr 09:00-14:00,17:00-20:00; We 09:00-14:00,17:00-20:00; Mo 09:00-14:00,17:00-20:00; Sa 09:00-14:00"
         },
-        "google_attempted": "2026-10-31"
+        "payment": {}
       }
     },
     {
@@ -764,17 +770,18 @@
           }
         ],
         "created": "2026-10-26",
-        "updated": "2026-10-31",
+        "updated": "2026-12-07",
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
           "hours": "google"
         },
         "apple_id_attempted": "2026-10-31",
+        "google_attempted": "2026-10-31",
         "hours": {
           "raw": "Tu 10:00-14:30,17:00-22:00; Th 10:00-14:30,17:00-22:00; Fr 10:00-14:30,17:00-22:30; We 10:00-14:30,17:00-22:00; Mo 10:00-14:30,17:00-22:00; Sa 10:00-14:30,17:00-22:30; Su 10:00-22:00"
         },
-        "google_attempted": "2026-10-31"
+        "payment": {}
       }
     },
     {
@@ -807,7 +814,7 @@
           }
         ],
         "created": "2026-10-26",
-        "updated": "2026-10-31",
+        "updated": "2026-12-07",
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
@@ -815,18 +822,18 @@
           "address.number": "osm",
           "address.postalcode": "osm",
           "address.city": "osm",
+          "hours": "apple",
           "payment.cards": "apple",
-          "payment.contactless": "apple",
-          "hours": "apple"
+          "payment.contactless": "apple"
+        },
+        "apple_attempted": "2026-10-31",
+        "hours": {
+          "raw": "Mo-Fr 09:00-14:00,17:30-21:00; Sa 09:00-14:00"
         },
         "payment": {
           "cards": "yes",
           "contactless": "yes"
-        },
-        "hours": {
-          "raw": "Mo-Fr 09:00-14:00,17:30-21:00; Sa 09:00-14:00"
-        },
-        "apple_attempted": "2026-10-31"
+        }
       }
     },
     {
@@ -850,13 +857,14 @@
           }
         ],
         "created": "2026-10-26",
-        "updated": "2026-10-26",
+        "updated": "2026-12-07",
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm"
         },
         "apple_id_attempted": "2026-10-31",
-        "google_attempted": "2026-10-31"
+        "google_attempted": "2026-10-31",
+        "payment": {}
       }
     },
     {
@@ -880,13 +888,14 @@
           }
         ],
         "created": "2026-10-26",
-        "updated": "2026-10-26",
+        "updated": "2026-12-07",
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm"
         },
         "apple_id_attempted": "2026-10-31",
-        "google_attempted": "2026-10-31"
+        "google_attempted": "2026-10-31",
+        "payment": {}
       }
     },
     {
@@ -910,7 +919,7 @@
           }
         ],
         "created": "2026-10-26",
-        "updated": "2026-11-02",
+        "updated": "2026-12-07",
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm"
@@ -946,7 +955,7 @@
           }
         ],
         "created": "2026-10-26",
-        "updated": "2026-10-26",
+        "updated": "2026-12-07",
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
@@ -956,7 +965,8 @@
           "address.city": "osm"
         },
         "apple_id_attempted": "2026-10-31",
-        "google_attempted": "2026-10-31"
+        "google_attempted": "2026-10-31",
+        "payment": {}
       }
     },
     {
@@ -985,7 +995,7 @@
           }
         ],
         "created": "2026-10-26",
-        "updated": "2026-10-26",
+        "updated": "2026-12-07",
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
@@ -995,7 +1005,8 @@
           "address.city": "osm"
         },
         "apple_id_attempted": "2026-10-31",
-        "google_attempted": "2026-10-31"
+        "google_attempted": "2026-10-31",
+        "payment": {}
       }
     },
     {
@@ -1019,7 +1030,7 @@
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "hours": {
           "raw": "Mo-Fr 10:00-14:00,16:00-20:00; Sa 10:00-14:00"
         },
@@ -1055,7 +1066,7 @@
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "sources_by_field": {
           "name": "osm",
           "address.street": "osm"
@@ -1088,7 +1099,7 @@
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "tags": [
           "barrierefrei"
         ],
@@ -1122,7 +1133,7 @@
           }
         ],
         "created": "2026-10-26",
-        "updated": "2026-11-02",
+        "updated": "2026-12-07",
         "tags": [
           "raucherbereich"
         ],
@@ -1156,13 +1167,14 @@
           }
         ],
         "created": "2026-10-26",
-        "updated": "2026-10-26",
+        "updated": "2026-12-07",
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm"
         },
         "apple_id_attempted": "2026-10-31",
-        "google_attempted": "2026-10-31"
+        "google_attempted": "2026-10-31",
+        "payment": {}
       }
     },
     {
@@ -1186,13 +1198,14 @@
           }
         ],
         "created": "2026-10-26",
-        "updated": "2026-10-26",
+        "updated": "2026-12-07",
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm"
         },
         "apple_id_attempted": "2026-10-31",
-        "google_attempted": "2026-10-31"
+        "google_attempted": "2026-10-31",
+        "payment": {}
       }
     },
     {
@@ -1216,13 +1229,14 @@
           }
         ],
         "created": "2026-10-26",
-        "updated": "2026-10-26",
+        "updated": "2026-12-07",
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm"
         },
         "apple_id_attempted": "2026-10-31",
-        "google_attempted": "2026-10-31"
+        "google_attempted": "2026-10-31",
+        "payment": {}
       }
     },
     {
@@ -1246,7 +1260,7 @@
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "sources_by_field": {
           "name": "osm"
         },
@@ -1276,7 +1290,7 @@
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "sources_by_field": {
           "name": "osm"
         },
@@ -1306,7 +1320,7 @@
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-11-30",
+        "updated": "2026-12-07",
         "sources_by_field": {
           "name": "osm"
         },
