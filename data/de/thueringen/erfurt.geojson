@@ -79,7 +79,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Mo-Su,PH 00:00-24:00"
         },
@@ -96,6 +96,51 @@
           "cards": "yes",
           "contactless": "yes",
           "girocard": "yes"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.0049132,
+          51.0034483
+        ]
+      },
+      "properties": {
+        "id": "tk_ef_osm_n12066223715",
+        "name": "Mengis Habesha",
+        "address": {},
+        "sources": [
+          {
+            "type": "osm",
+            "id": "node/12066223715",
+            "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "10917422720126679240"
+          }
+        ],
+        "created": "2026-06-29",
+        "updated": "2026-12-14",
+        "hours": {
+          "raw": "Mo-Th,Su 12:00-24:00; Fr 12:00-02:00, Sa 12:00-03:00"
+        },
+        "payment": {
+          "cash": "yes",
+          "cards": "yes",
+          "contactless": "unknown",
+          "girocard": "unknown"
+        },
+        "sources_by_field": {
+          "name": "osm",
+          "hours": "osm",
+          "payment.cash": "osm",
+          "payment.cards": "osm",
+          "payment.contactless": "osm",
+          "payment.girocard": "osm"
         }
       }
     },
@@ -127,7 +172,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "sources_by_field": {
           "name": "osm",
           "address.street": "osm",
@@ -172,7 +217,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Mo-Sa 14:00-22:00; Su 14:00-20:00"
         },
@@ -223,7 +268,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Mo-Fr 08:00-18:00; Sa 08:00-13:00; Su off"
         },
@@ -237,6 +282,101 @@
           "contactless": "yes",
           "girocard": "yes"
         }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.028517,
+          50.9775003
+        ]
+      },
+      "properties": {
+        "id": "tk_ef_osm_n14110410302",
+        "name": "green.erfurt highappy",
+        "address": {
+          "street": "Fischmarkt",
+          "number": "5",
+          "postalcode": "99084"
+        },
+        "sources": [
+          {
+            "type": "osm",
+            "id": "node/14110410302",
+            "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJZUlrQVdzpEcRZRAiJnQXW3E"
+          }
+        ],
+        "created": "2026-10-12",
+        "updated": "2026-12-14",
+        "hours": {
+          "raw": "Tu 12:00-20:00; Th 12:00-20:00; Fr 12:00-20:00; We 12:00-20:00; Mo 12:00-20:00; Sa 12:00-20:00"
+        },
+        "sources_by_field": {
+          "name": "osm",
+          "address.street": "osm",
+          "address.number": "osm",
+          "address.postalcode": "osm",
+          "hours": "google"
+        },
+        "apple_id_attempted": "2026-12-13",
+        "google_attempted": "2026-12-13",
+        "payment": {}
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.0108647,
+          51.016853
+        ]
+      },
+      "properties": {
+        "id": "tk_ef_osm_n14391663450",
+        "name": "Getränke-Discount Weyrauch",
+        "address": {
+          "street": "August-Röbling-Straße",
+          "number": "13",
+          "postalcode": "99091",
+          "city": "Erfurt"
+        },
+        "sources": [
+          {
+            "type": "osm",
+            "id": "node/14391663450",
+            "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJCSO59qFtpEcRm10_0L7XHBk"
+          }
+        ],
+        "created": "2026-11-23",
+        "updated": "2026-12-14",
+        "hours": {
+          "raw": "Tu 08:30-18:30; Th 08:30-18:30; Fr 08:30-18:30; We 08:30-18:30; Mo 08:30-18:30; Sa 08:30-15:00"
+        },
+        "tags": [
+          "barrierefrei"
+        ],
+        "sources_by_field": {
+          "name": "osm",
+          "address.street": "osm",
+          "address.number": "osm",
+          "address.postalcode": "osm",
+          "address.city": "osm",
+          "hours": "google"
+        },
+        "apple_id_attempted": "2026-12-13",
+        "google_attempted": "2026-12-13",
+        "payment": {}
       }
     },
     {
@@ -321,7 +461,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "24/7"
         },
@@ -379,7 +519,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Mo-Fr 09:00-16:00; Sa 11:00-13:00; PH,Su off"
         },
@@ -428,7 +568,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Mo-Th 09:00-01:00, Su 09:00-01:00, Sa 09:00-03:00"
         },
@@ -477,7 +617,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 10:00-21:00; Su 10:00-20:00"
         },
@@ -527,7 +667,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Mo-Fr 07:00-23:00, Sa 09:00-20:00"
         },
@@ -581,7 +721,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Mo-We,Fr 09:00-21:00; Th 13:00-21:00; Sa,Su 10:00-20:00; PH 10:00-18:00"
         },
@@ -688,7 +828,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Mo-Th 14:00-24:00, Fr,Sa 14:00-02:00, Su,PH 11:00-23:00"
         },
@@ -741,7 +881,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "sources_by_field": {
           "name": "osm",
           "address.street": "osm",
@@ -793,7 +933,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "sources_by_field": {
           "name": "osm",
           "address.street": "osm",
@@ -836,7 +976,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "sources_by_field": {
           "name": "osm"
         },
@@ -928,26 +1068,26 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-13",
+        "updated": "2026-12-14",
         "sources_by_field": {
           "name": "osm",
           "address.street": "osm",
           "address.number": "osm",
           "address.postalcode": "osm",
           "address.city": "osm",
-          "payment.cards": "apple",
-          "hours": "apple"
+          "hours": "apple",
+          "payment.cards": "apple"
         },
+        "apple_attempted": "2026-12-13",
         "google_attempted": "2026-09-06",
+        "hours": {
+          "raw": "Su 00:00-01:00,12:00-24:00; Mo-We 14:00-24:00; Th-Fr 13:00-24:00; Sa 00:00-01:00,13:00-24:00"
+        },
         "payment": {
           "cards": "yes",
           "contactless": "yes",
           "girocard": "yes"
-        },
-        "hours": {
-          "raw": "Su 00:00-01:00,12:00-24:00; Mo-We 14:00-24:00; Th-Fr 13:00-24:00; Sa 00:00-01:00,13:00-24:00"
-        },
-        "apple_attempted": "2026-12-13"
+        }
       }
     },
     {
@@ -985,7 +1125,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Mo-Fr 09:00-18:00; Sa 09:00-15:00"
         },
@@ -1030,7 +1170,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Tu 17:00-23:00; Th 17:00-23:00; Fr 17:00-23:00; We 17:00-23:00; Mo 17:00-23:00; Sa 17:00-23:00; Su 11:00-23:00"
         },
@@ -1139,7 +1279,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Tu 12:00-00:00; Th 12:00-00:00; Fr 12:00-00:00; We 12:00-00:00; Mo 12:00-00:00; Sa 12:00-00:00; Su 12:00-00:15"
         },
@@ -1186,7 +1326,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Mo-Sa 08:00-19:00"
         },
@@ -1243,7 +1383,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Mo-Fr 07:00-18:00; Sa 08:00-14:00"
         },
@@ -1350,7 +1490,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Tu 16:00-00:00; Th 16:00-00:00; Fr 15:00-03:00; We 16:00-00:00; Mo 16:00-00:00; Sa 15:00-03:00; Su 13:00-00:00"
         },
@@ -1450,7 +1590,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Mo-Fr 07:00-20:00; Sa 10:00-20:00"
         },
@@ -1524,6 +1664,44 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          11.0294718,
+          50.9733927
+        ]
+      },
+      "properties": {
+        "id": "tk_ef_osm_n671401929",
+        "name": "Lotto Toto Oblenz",
+        "address": {},
+        "sources": [
+          {
+            "type": "osm",
+            "id": "node/671401929",
+            "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "463848294296143634"
+          }
+        ],
+        "created": "2026-05-20",
+        "updated": "2026-12-14",
+        "hours": {
+          "raw": "Mo-Fr 08:00-18:30; Sa 09:00-16:00"
+        },
+        "sources_by_field": {
+          "name": "osm",
+          "hours": "apple"
+        },
+        "apple_attempted": "2026-12-13",
+        "google_attempted": "2026-12-13",
+        "payment": {}
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           11.034695,
           50.9791667
         ]
@@ -1550,7 +1728,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "sources_by_field": {
           "name": "osm"
         },
@@ -1598,7 +1776,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Tu-Fr 07:00-17:00; Sa 07:00-12:00; PH closed; Mo 07:00-13:00"
         },
@@ -1642,7 +1820,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Mo-Th 11:00-24:00, Fr 11:00-01:00, Sa 10:00-01:00, Su 10:00-24:00"
         },
@@ -1695,7 +1873,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Mo-Th 13:00-24:00, Su 11:00-22:30, Fr,Sa 13:00-01:00"
         },
@@ -1754,7 +1932,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "We-Su 12:00-18:00; Mo,Tu off"
         },
@@ -1803,7 +1981,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Mo-Sa 14:00-24:00; Su 14:00-22:00"
         },
@@ -1847,7 +2025,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Mo-Fr 08:00-18:30, Sa 10:00-12:00"
         },
@@ -1991,7 +2169,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Mo-Sa 14:00-24:00; Su 14:00-22:00"
         },
@@ -2041,7 +2219,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Mo-Su 12:00-24:00"
         },
@@ -2092,7 +2270,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "sources_by_field": {
           "name": "osm",
           "hours": "google"
@@ -2104,6 +2282,51 @@
         "payment": {
           "cards": "yes",
           "girocard": "yes"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5781832,
+          50.9232593
+        ]
+      },
+      "properties": {
+        "id": "tk_ef_osm_w1141062166",
+        "name": "k Presse und Buch",
+        "address": {},
+        "sources": [
+          {
+            "type": "osm",
+            "id": "way/1141062166",
+            "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "6757394764662711698"
+          }
+        ],
+        "created": "2026-05-20",
+        "updated": "2026-12-14",
+        "hours": {
+          "raw": "Mo-Su 12:15-16:30"
+        },
+        "payment": {
+          "cash": "unknown",
+          "cards": "yes",
+          "contactless": "unknown",
+          "girocard": "unknown"
+        },
+        "sources_by_field": {
+          "name": "osm",
+          "hours": "osm",
+          "payment.cash": "osm",
+          "payment.cards": "osm",
+          "payment.contactless": "osm",
+          "payment.girocard": "osm"
         }
       }
     },
@@ -2137,7 +2360,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "sources_by_field": {
           "name": "osm",
           "address.street": "osm",
@@ -2184,7 +2407,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Mo-Th 07:00-19:00; Fr 07:00-20:00; Sa,Su,PH 10:00-18:00"
         },
@@ -2254,136 +2477,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.0049132,
-          51.0034483
+          11.5816388,
+          50.929417
         ]
       },
       "properties": {
-        "id": "tk_ef_osm_n12066223715",
-        "name": "Mengis Habesha",
-        "address": {},
+        "id": "tk_ef_osm_n14490810601",
+        "name": "10er Spätkauf",
+        "address": {
+          "street": "Krautgasse",
+          "number": "19"
+        },
         "sources": [
           {
             "type": "osm",
-            "id": "node/12066223715",
+            "id": "node/14490810601",
             "version": 0
-          },
-          {
-            "type": "apple",
-            "id": "10917422720126679240"
           }
         ],
-        "created": "2026-06-29",
-        "updated": "2026-12-07",
+        "created": "2026-12-14",
+        "updated": "2026-12-14",
         "hours": {
-          "raw": "Mo-Th,Su 12:00-24:00; Fr 12:00-02:00, Sa 12:00-03:00"
-        },
-        "payment": {
-          "cash": "yes",
-          "cards": "yes",
-          "contactless": "unknown",
-          "girocard": "unknown"
+          "raw": "Tu-Th 10:00-00:00; Fr-Sa 12:00-03:00; Su 12:00-22:00"
         },
         "sources_by_field": {
           "name": "osm",
-          "hours": "osm",
-          "payment.cash": "osm",
-          "payment.cards": "osm",
-          "payment.contactless": "osm",
-          "payment.girocard": "osm"
+          "address.street": "osm",
+          "address.number": "osm",
+          "hours": "osm"
         }
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          11.028517,
-          50.9775003
-        ]
-      },
-      "properties": {
-        "id": "tk_ef_osm_n14110410302",
-        "name": "green.erfurt highappy",
-        "address": {
-          "street": "Fischmarkt",
-          "number": "5",
-          "postalcode": "99084"
-        },
-        "sources": [
-          {
-            "type": "osm",
-            "id": "node/14110410302",
-            "version": 0
-          },
-          {
-            "type": "gmaps",
-            "id": "ChIJZUlrQVdzpEcRZRAiJnQXW3E"
-          }
-        ],
-        "created": "2026-10-12",
-        "updated": "2026-12-13",
-        "hours": {
-          "raw": "Tu 12:00-20:00; Th 12:00-20:00; Fr 12:00-20:00; We 12:00-20:00; Mo 12:00-20:00; Sa 12:00-20:00"
-        },
-        "sources_by_field": {
-          "name": "osm",
-          "address.street": "osm",
-          "address.number": "osm",
-          "address.postalcode": "osm",
-          "hours": "google"
-        },
-        "payment": {},
-        "apple_id_attempted": "2026-12-13",
-        "google_attempted": "2026-12-13"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          11.0108647,
-          51.016853
-        ]
-      },
-      "properties": {
-        "id": "tk_ef_osm_n14391663450",
-        "name": "Getränke-Discount Weyrauch",
-        "address": {
-          "street": "August-Röbling-Straße",
-          "number": "13",
-          "postalcode": "99091",
-          "city": "Erfurt"
-        },
-        "sources": [
-          {
-            "type": "osm",
-            "id": "node/14391663450",
-            "version": 0
-          },
-          {
-            "type": "gmaps",
-            "id": "ChIJCSO59qFtpEcRm10_0L7XHBk"
-          }
-        ],
-        "created": "2026-11-23",
-        "updated": "2026-12-13",
-        "sources_by_field": {
-          "name": "osm",
-          "address.street": "osm",
-          "address.number": "osm",
-          "address.postalcode": "osm",
-          "address.city": "osm",
-          "hours": "google"
-        },
-        "payment": {},
-        "apple_id_attempted": "2026-12-13",
-        "hours": {
-          "raw": "Tu 08:30-18:30; Th 08:30-18:30; Fr 08:30-18:30; We 08:30-18:30; Mo 08:30-18:30; Sa 08:30-15:00"
-        },
-        "google_attempted": "2026-12-13"
       }
     },
     {
@@ -2407,7 +2529,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "sources_by_field": {
           "name": "osm"
         },
@@ -2485,7 +2607,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Mo-Fr 07:00-18:00; Sa 08:00-12:00"
         },
@@ -2528,7 +2650,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "sources_by_field": {
           "name": "osm",
           "address.street": "osm",
@@ -2620,7 +2742,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Mo-Fr 07:00-18:00; Sa 08:00-14:00"
         },
@@ -2669,7 +2791,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Mo-Fr 06:00-18:30; Sa 07:00-14:00"
         },
@@ -2723,7 +2845,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Mo-Sa 07:00-20:00"
         },
@@ -2813,7 +2935,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "payment": {
           "cash": "yes",
           "cards": "yes",
@@ -2862,7 +2984,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "sources_by_field": {
           "name": "osm",
           "address.street": "osm",
@@ -2897,7 +3019,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "sources_by_field": {
           "name": "osm"
         },
@@ -2930,7 +3052,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "sources_by_field": {
           "name": "osm",
           "address.postalcode": "osm",
@@ -2962,7 +3084,7 @@
           }
         ],
         "created": "2026-07-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "sources_by_field": {
           "name": "osm"
         },
@@ -2997,7 +3119,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "sources_by_field": {
           "name": "osm",
           "address.street": "osm",
@@ -3008,44 +3130,6 @@
         "apple_id_attempted": "2026-12-13",
         "google_attempted": "2026-12-13",
         "payment": {}
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          11.0294718,
-          50.9733927
-        ]
-      },
-      "properties": {
-        "id": "tk_ef_osm_n671401929",
-        "name": "Lotto Toto Oblenz",
-        "address": {},
-        "sources": [
-          {
-            "type": "osm",
-            "id": "node/671401929",
-            "version": 0
-          },
-          {
-            "type": "apple",
-            "id": "463848294296143634"
-          }
-        ],
-        "created": "2026-05-20",
-        "updated": "2026-12-07",
-        "hours": {
-          "raw": "Mo-Fr 08:00-18:30; Sa 09:00-16:00"
-        },
-        "sources_by_field": {
-          "name": "osm",
-          "hours": "apple"
-        },
-        "google_attempted": "2026-12-13",
-        "payment": {},
-        "apple_attempted": "2026-12-13"
       }
     },
     {
@@ -3100,7 +3184,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Mo-Sa 09:00-20:00"
         },
@@ -3115,51 +3199,6 @@
         "apple_id_attempted": "2026-12-13",
         "google_attempted": "2026-12-13",
         "payment": {}
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          11.5781832,
-          50.9232593
-        ]
-      },
-      "properties": {
-        "id": "tk_ef_osm_w1141062166",
-        "name": "k Presse und Buch",
-        "address": {},
-        "sources": [
-          {
-            "type": "osm",
-            "id": "way/1141062166",
-            "version": 0
-          },
-          {
-            "type": "apple",
-            "id": "6757394764662711698"
-          }
-        ],
-        "created": "2026-05-20",
-        "updated": "2026-12-07",
-        "hours": {
-          "raw": "Mo-Su 12:15-16:30"
-        },
-        "payment": {
-          "cash": "unknown",
-          "cards": "yes",
-          "contactless": "unknown",
-          "girocard": "unknown"
-        },
-        "sources_by_field": {
-          "name": "osm",
-          "hours": "osm",
-          "payment.cash": "osm",
-          "payment.cards": "osm",
-          "payment.contactless": "osm",
-          "payment.girocard": "osm"
-        }
       }
     },
     {
@@ -3183,7 +3222,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "sources_by_field": {
           "name": "osm"
         },
@@ -3213,7 +3252,7 @@
           }
         ],
         "created": "2026-11-23",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "payment": {
           "cash": "no",
           "cards": "unknown",
@@ -3252,7 +3291,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Mo-Fr 06:00-22:00; Sa,Su 07:30-22:00"
         },
@@ -3294,7 +3333,7 @@
           }
         ],
         "created": "2026-05-20",
-        "updated": "2026-12-07",
+        "updated": "2026-12-14",
         "hours": {
           "raw": "Mo-Fr 06:00-20:00; Sa 08:00-19:00; Su 08:00-20:00"
         },
