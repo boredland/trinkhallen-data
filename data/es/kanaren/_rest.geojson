@@ -19,18 +19,28 @@
             "type": "osm",
             "id": "node/10037916300",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "11569073412537014289"
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJP3JAvrXNQQwRaJlv3ifC-dE"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "24/7"
+          "raw": "Mo-Su 00:00-24:00"
         },
         "sources_by_field": {
           "name": "osm",
-          "hours": "osm"
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {},
+        "apple_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -54,6 +64,10 @@
             "type": "osm",
             "id": "node/10038010956",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJA-pTFoXMQQwRVjEGN8xR2YY"
           }
         ],
         "created": "2026-10-14",
@@ -63,7 +77,9 @@
           "address.street": "osm",
           "address.number": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -92,7 +108,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -121,7 +139,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -151,7 +171,9 @@
           "name": "osm"
         },
         "payment": {},
-        "osm_removed": true
+        "osm_removed": true,
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -184,7 +206,9 @@
           "name": "osm",
           "hours": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -233,7 +257,8 @@
           "payment.cards": "osm",
           "payment.contactless": "osm",
           "payment.girocard": "osm"
-        }
+        },
+        "apple_id_attempted": "2027-01-01"
       }
     },
     {
@@ -266,7 +291,9 @@
           "name": "osm",
           "hours": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -295,7 +322,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -324,7 +353,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -345,19 +376,25 @@
             "type": "osm",
             "id": "node/10745064334",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJry43CROVQAwRlehObfuQ_pw"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "Mo-Su 09:00-23:00"
+          "raw": "Tu 09:00-23:00; Th 09:00-23:00; Fr 09:00-23:00; We 09:00-23:00; Mo 09:00-23:00; Sa 09:00-23:00; Su 09:00-23:00"
         },
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
-          "hours": "osm"
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -381,10 +418,14 @@
             "type": "osm",
             "id": "node/10796958241",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJI6NUo__rawwRCtFLLUg-mtU"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "payment": {
           "cash": "unknown",
           "cards": "yes",
@@ -402,8 +443,14 @@
           "payment.cash": "osm",
           "payment.cards": "osm",
           "payment.contactless": "osm",
-          "payment.girocard": "osm"
-        }
+          "payment.girocard": "osm",
+          "hours": "google"
+        },
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 07:00-15:00; Th 07:00-15:00; Fr 07:00-15:00; We 07:00-15:00; Mo 07:00-15:00; Sa 07:00-15:00; Su 08:00-15:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -424,15 +471,25 @@
             "type": "osm",
             "id": "node/10804115308",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "7299861542576512451"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {},
+        "hours": {
+          "raw": "Mo-Sa 08:00-21:00; Su 09:00-21:00"
+        },
+        "apple_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -455,20 +512,26 @@
             "type": "osm",
             "id": "node/10819355594",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJAaOCXt3NQQwRDWEAKVwbZYI"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "Mo-Sa 09:00-21:00; Su 10:00-20:00"
+          "raw": "Tu 09:00-20:00; Th 09:00-20:00; Fr 09:00-20:00; We 09:00-20:00; Mo 09:00-20:00; Sa 09:00-15:30"
         },
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
           "address.number": "osm",
-          "hours": "osm"
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -496,7 +559,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -524,7 +589,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -553,7 +620,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -574,19 +643,25 @@
             "type": "osm",
             "id": "node/11306993637",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJj-Ulqi_zQAwRs4XL9oxYg48"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "Mo-Fr 09:30-20:30; Sa 09:30-20:00"
+          "raw": "Tu 09:00-20:30; Th 09:30-20:30; Fr 09:30-20:30; We 09:00-20:30; Mo 09:00-20:30; Sa 09:30-20:00"
         },
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
-          "hours": "osm"
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -607,15 +682,29 @@
             "type": "osm",
             "id": "node/11365811029",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "6493696644024805106"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Mo-Fr 08:30-13:30,17:00-20:00; Sa 08:30-13:30"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -644,7 +733,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -698,15 +789,25 @@
             "type": "osm",
             "id": "node/11626998260",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJycuZ2YF_agwRRKi4dAzvDRg"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 08:00-21:00; Th 08:00-21:00; Fr 09:00-17:00; We 09:00-17:00; Mo 08:00-21:00; Sa 08:00-21:00; Su 08:00-17:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -739,7 +840,9 @@
           "name": "osm",
           "hours": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -768,7 +871,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -796,7 +901,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -822,19 +929,33 @@
             "type": "osm",
             "id": "node/11757701402",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "2671020157200336684"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
           "address.street": "osm",
           "address.number": "osm",
           "address.postalcode": "osm",
-          "address.city": "osm"
+          "address.city": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Mo-Su 08:00-23:00"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -855,15 +976,29 @@
             "type": "osm",
             "id": "node/1176053086",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "12376671850636126250"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Su 08:30-22:00; Mo-Sa 09:00-22:00"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -889,19 +1024,29 @@
             "type": "osm",
             "id": "node/11768440175",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJZ26FFj-WQAwRuiRZhahmy4s"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
           "address.street": "osm",
           "address.number": "osm",
           "address.postalcode": "osm",
-          "address.city": "osm"
+          "address.city": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 09:00-13:30,17:00-21:00; Th 09:00-13:30,17:00-21:00; Fr 09:00-13:30,17:00-21:00; We 09:00-13:30,17:00-21:00; Mo 09:00-13:30,17:00-21:00; Sa 09:00-14:00,17:00-20:00; Su 09:00-14:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -922,14 +1067,28 @@
             "type": "osm",
             "id": "node/11881759669",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "3174706987854790064"
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJDSdQKwBjPwwRT_oIA-fVkI4"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "hours": {
+          "raw": "Tu 10:30-18:30; Th 10:30-18:30; Fr 10:30-18:30; We 10:30-18:30; Mo 11:00-18:00; Sa 10:30-18:30; Su 10:30-18:30"
+        },
+        "apple_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -950,6 +1109,10 @@
             "type": "osm",
             "id": "node/12009803586",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJqxJxbwDlagwRN9zTuRjFMwA"
           }
         ],
         "created": "2026-10-19",
@@ -958,7 +1121,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -987,7 +1152,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -1016,7 +1183,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -1037,15 +1206,25 @@
             "type": "osm",
             "id": "node/12333350586",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJG-dQVQAnRgwR9-LQhkY0b1E"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 09:30-23:30; Th 09:30-23:30; Fr 14:00-23:30; We 09:30-23:30; Mo 09:30-23:30; Sa 09:00-00:00; Su 10:00-23:30"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -1074,7 +1253,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -1107,7 +1288,9 @@
           "name": "osm",
           "hours": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -1128,15 +1311,25 @@
             "type": "osm",
             "id": "node/12405745613",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJl997tKonRgwRP3aKmngt6fc"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 07:30-23:45; Th 07:30-23:45; Fr 07:30-23:45; We 07:30-23:45; Mo 07:30-23:45; Sa 07:30-23:45; Su 07:30-23:45"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -1157,19 +1350,29 @@
             "type": "osm",
             "id": "node/12406992913",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "14981490722153298002"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "Mo-Su 07:30-23:00"
+          "raw": "Mo-Su 08:00-22:30"
         },
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
-          "hours": "osm"
+          "hours": "apple",
+          "payment.cards": "apple",
+          "payment.contactless": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -1197,7 +1400,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -1231,7 +1436,9 @@
           "hours": "osm"
         },
         "payment": {},
-        "osm_removed": true
+        "osm_removed": true,
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -1252,19 +1459,25 @@
             "type": "osm",
             "id": "node/1278195714",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJbW3wmFHVQQwRf-rZV9z8llU"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "Mo-Fr 08:00-13:30,16:00-18:00; Sa,Su 08:00-14:00; PH 09:00-14:00"
+          "raw": "Tu 08:00-13:30,15:30-19:30; Th 08:00-13:30,15:30-19:30; Fr 08:00-13:30,15:30-19:30; We 08:00-13:30,15:30-19:30; Mo 08:00-13:30,15:30-19:30; Sa 08:00-14:00; Su 08:00-14:00"
         },
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
-          "hours": "osm"
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -1285,14 +1498,24 @@
             "type": "osm",
             "id": "node/12921734934",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJU3r0AX_tawwRkzmnNpJl1sE"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 07:30-16:30; Th 07:30-16:30; Fr 07:30-16:30; We 07:30-16:30; Mo 07:30-16:30"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -1313,14 +1536,24 @@
             "type": "osm",
             "id": "node/12942417837",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJZQbQYADsawwRdpofaJkHAFk"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 08:30-13:15,17:10-19:15; Th 08:30-13:15,17:10-19:15; Mo 08:30-13:15,17:10-19:15; Sa 08:30-13:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -1348,7 +1581,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -1369,14 +1604,28 @@
             "type": "osm",
             "id": "node/12985576369",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "13270947132825901749"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Tu-Su 11:00-16:30,18:30-23:30"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -1404,7 +1653,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -1432,7 +1683,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -1458,19 +1711,29 @@
             "type": "osm",
             "id": "node/1319067018",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJCz2lkLlhagwRcV6MmV2JUcA"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
           "address.street": "osm",
           "address.number": "osm",
           "address.postalcode": "osm",
-          "address.city": "osm"
+          "address.city": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 08:30-13:00,16:30-20:00; Th 08:30-13:00,16:30-20:00; Fr 08:30-13:00,16:30-20:00; We 08:30-13:00,16:30-20:00; Mo 08:30-13:00,16:30-20:00; Sa 08:30-14:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -1505,7 +1768,9 @@
           "address.street": "osm",
           "hours": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -1534,7 +1799,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -1555,6 +1822,10 @@
             "type": "osm",
             "id": "node/13279652284",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJc9BDCziVQAwRECyFozEBWQ4"
           }
         ],
         "created": "2026-10-19",
@@ -1563,7 +1834,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -1592,7 +1865,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -1613,19 +1888,25 @@
             "type": "osm",
             "id": "node/1341212675",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJf9sLNPOJagwRHatdUB6O_dI"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "Mo-Sa 08:30-13:30, 16:30-20:30; Su 08:30-13:30"
+          "raw": "Tu 08:00-13:15,16:00-20:00; Th 08:00-13:15,16:00-20:00; Fr 08:00-13:15,16:00-20:00; We 08:00-13:15,16:00-20:00; Sa 08:00-13:15,16:00-20:00; Su 08:00-13:15"
         },
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
-          "hours": "osm"
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -1651,10 +1932,14 @@
             "type": "osm",
             "id": "node/13585155512",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "16572449685907925024"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
           "raw": "Mo-Su 08:00-23:00"
         },
@@ -1665,9 +1950,15 @@
           "address.number": "osm",
           "address.postalcode": "osm",
           "address.city": "osm",
-          "hours": "osm"
+          "hours": "apple",
+          "payment.cards": "apple",
+          "payment.contactless": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -1709,7 +2000,9 @@
           "address.city": "osm",
           "hours": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -1730,14 +2023,24 @@
             "type": "osm",
             "id": "node/13638142766",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJmQzEeRAtQAwRxgTH-fMhhNo"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 07:30-20:00; Th 07:30-20:00; Fr 07:30-20:00; We 07:30-20:00; Mo 07:30-20:00; Sa 07:30-20:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -1766,7 +2069,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -1787,15 +2092,29 @@
             "type": "osm",
             "id": "node/13948477501",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "13025576654816726697"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Tu-Fr,Su 10:00-14:30,17:30-21:00; Mo 10:00-15:30,18:00-21:00"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -1821,12 +2140,16 @@
             "type": "osm",
             "id": "node/14143669782",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJXUVjdvjVQQwRXv8ZLppXDwA"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "Mo-Sa 08:30-13:00, Mo-Fr 17:00-19:30"
+          "raw": "Tu 08:30-13:00,17:00-19:30; Th 08:30-13:00,17:00-19:30; Fr 08:30-13:00,17:00-19:30; We 08:30-13:00,17:00-19:30; Mo 08:30-13:00,17:00-19:30; Sa 08:30-13:00"
         },
         "kind": "convenience",
         "sources_by_field": {
@@ -1835,9 +2158,11 @@
           "address.number": "osm",
           "address.postalcode": "osm",
           "address.city": "osm",
-          "hours": "osm"
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -1870,7 +2195,9 @@
           "name": "osm",
           "hours": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -1899,7 +2226,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -1928,7 +2257,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -1956,7 +2287,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -1977,15 +2310,25 @@
             "type": "osm",
             "id": "node/14480632602",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJvVqr6FOYRwwR-aP2eoEuqQQ"
           }
         ],
         "created": "2026-12-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 08:00-20:00; Th 08:00-20:00; Fr 08:00-20:00; We 08:00-20:00; Sa 08:00-20:00; Su 08:00-14:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -2018,7 +2361,9 @@
           "name": "osm",
           "hours": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -2046,7 +2391,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -2079,7 +2426,9 @@
           "name": "osm",
           "hours": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -2100,6 +2449,10 @@
             "type": "osm",
             "id": "node/1505366799",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJOZwXDVyfagwRi6b65tq_4s0"
           }
         ],
         "created": "2026-10-19",
@@ -2108,7 +2461,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -2141,7 +2496,9 @@
           "name": "osm",
           "hours": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -2170,7 +2527,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -2191,15 +2550,29 @@
             "type": "osm",
             "id": "node/1541240819",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "12955666531856253363"
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJLyxYoVCXagwRD-Tuam9YkYE"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "hours": {
+          "raw": "Tu 08:00-22:00; Th 08:00-22:00; Fr 08:00-22:00; We 08:00-22:00; Mo 08:00-22:00; Sa 08:00-22:00; Su 08:00-22:00"
+        },
+        "apple_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -2255,7 +2628,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -2283,7 +2658,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -2304,15 +2681,25 @@
             "type": "osm",
             "id": "node/1687513959",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJzVj9roQxRgwRzK4ID4vvVVQ"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 08:00-02:00; Th 08:00-02:00; Fr 08:00-02:00; We 08:00-02:00; Mo 08:00-02:00; Sa 08:00-02:00; Su 08:00-02:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -2350,7 +2737,9 @@
           "address.city": "osm",
           "hours": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -2379,7 +2768,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -2407,7 +2798,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -2448,7 +2841,8 @@
           "payment.cards": "osm",
           "payment.contactless": "osm",
           "payment.girocard": "osm"
-        }
+        },
+        "apple_id_attempted": "2027-01-01"
       }
     },
     {
@@ -2476,7 +2870,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -2505,7 +2901,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -2526,15 +2924,25 @@
             "type": "osm",
             "id": "node/1787005268",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJI5vb_n6nSAwRUb1lNK_sFoA"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "bar",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 12:00-18:00; Th 12:00-18:00; Mo 12:00-18:00; Sa 12:00-21:00; Su 12:00-21:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -2563,7 +2971,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -2591,7 +3001,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -2641,7 +3053,8 @@
           "payment.cards": "osm",
           "payment.contactless": "osm",
           "payment.girocard": "osm"
-        }
+        },
+        "apple_id_attempted": "2027-01-01"
       }
     },
     {
@@ -2669,7 +3082,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -2690,19 +3105,29 @@
             "type": "osm",
             "id": "node/2052990214",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "17342231623544533879"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "Mo-Su 07:30-22:00"
+          "raw": "Mo-Sa 07:00-22:00; Su 08:00-22:00"
         },
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
-          "hours": "osm"
+          "hours": "apple",
+          "payment.cards": "apple",
+          "payment.contactless": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -2730,7 +3155,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -2758,7 +3185,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -2779,18 +3208,32 @@
             "type": "osm",
             "id": "node/2155384426",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "590881049249319033"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "tags": [
           "barrierefrei"
         ],
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Mo-Su 08:00-22:00"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -2819,7 +3262,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -2847,7 +3292,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -2868,14 +3315,28 @@
             "type": "osm",
             "id": "node/2503316623",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "377302248367867968"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Mo-Su 07:00-24:00"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -2896,6 +3357,10 @@
             "type": "osm",
             "id": "node/2503316633",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJgV-wduDMQQwRxVzzM0zo7iw"
           }
         ],
         "created": "2026-10-14",
@@ -2903,7 +3368,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -2924,14 +3391,24 @@
             "type": "osm",
             "id": "node/2503316639",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJl0bfg-DMQQwR1AloPPLPjY8"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 07:30-21:00; Th 07:30-21:00; Fr 07:30-21:00; We 07:30-21:00; Mo 07:30-21:00; Sa 08:00-15:00; Su 08:00-15:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -2952,6 +3429,10 @@
             "type": "osm",
             "id": "node/2504461956",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJ4y1A0u_MQQwR7Xl3rsoOowA"
           }
         ],
         "created": "2026-10-14",
@@ -2959,7 +3440,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -2980,6 +3463,10 @@
             "type": "osm",
             "id": "node/2504992944",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJaTkFpK_NQQwR2kEtBJOYpvc"
           }
         ],
         "created": "2026-10-14",
@@ -2987,7 +3474,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -3008,6 +3497,10 @@
             "type": "osm",
             "id": "node/2562547916",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJKRbcz-jMQQwRssjIMTCMBhg"
           }
         ],
         "created": "2026-10-14",
@@ -3015,7 +3508,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -3043,7 +3538,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -3064,14 +3561,24 @@
             "type": "osm",
             "id": "node/2587900131",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJ0zyiwfTNQQwRXMeKtKPWxi0"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 08:00-21:00; Th 08:00-20:00; Fr 08:00-20:00; We 08:00-21:00; Mo 08:00-20:00; Sa 08:00-17:30"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -3100,7 +3607,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -3121,14 +3630,28 @@
             "type": "osm",
             "id": "node/2596429168",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "12520476705613729223"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Mo-Fr 08:30-13:30,17:00-20:00; Sa 08:30-13:30"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -3149,19 +3672,25 @@
             "type": "osm",
             "id": "node/2620150375",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJ-14xR3mbagwRYJN7EEsFfTg"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "Mo-Su 09:00-13:30,17:00-20:00"
+          "raw": "Tu 09:00-13:30,17:00-20:00; Th 09:00-13:30,17:00-20:00; Fr 10:00-13:00; Mo 09:00-13:30,17:00-20:00; Sa 09:00-13:30,17:00-20:00; Su 09:00-13:30"
         },
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
-          "hours": "osm"
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -3190,7 +3719,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -3218,7 +3749,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -3239,15 +3772,30 @@
             "type": "osm",
             "id": "node/2820922845",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "4625993182099118518"
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJzcjqZgCbQAwR3Lm0ovIElXk"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "apple_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -3276,7 +3824,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -3302,6 +3852,10 @@
             "type": "osm",
             "id": "node/2939351567",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJy_zN5RWVQAwRZ_Nz6apXupE"
           }
         ],
         "created": "2026-10-19",
@@ -3314,7 +3868,9 @@
           "address.postalcode": "osm",
           "address.city": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -3343,7 +3899,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -3371,7 +3929,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -3392,6 +3952,10 @@
             "type": "osm",
             "id": "node/3097154718",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJHxy-bn7LQQwRNVo6IOyShUg"
           }
         ],
         "created": "2026-10-19",
@@ -3400,7 +3964,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -3421,6 +3987,10 @@
             "type": "osm",
             "id": "node/3097155424",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJb8Jq-ZLLQQwR9wwOCTNk3Lk"
           }
         ],
         "created": "2026-10-14",
@@ -3428,7 +3998,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -3449,6 +4021,10 @@
             "type": "osm",
             "id": "node/312547819",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJOzyUtGSXagwRDW3_qvGIroY"
           }
         ],
         "created": "2026-10-19",
@@ -3457,7 +4033,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -3486,7 +4064,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -3512,12 +4092,16 @@
             "type": "osm",
             "id": "node/314216800",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJf9m2ywyXagwRfADmRrdizZ0"
           }
         ],
         "created": "2026-10-26",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "Mo-Su 12:00-01:00"
+          "raw": "Tu 12:00-01:00; Th 12:00-01:00; Fr 12:00-01:00; We 12:00-01:00; Mo 12:00-01:00; Sa 12:00-01:00; Su 12:00-01:00"
         },
         "kind": "bar",
         "sources_by_field": {
@@ -3526,9 +4110,11 @@
           "address.number": "osm",
           "address.postalcode": "osm",
           "address.city": "osm",
-          "hours": "osm"
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -3554,19 +4140,29 @@
             "type": "osm",
             "id": "node/3157694974",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJibONi-V_agwRFPCUd9OS5e8"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
           "address.street": "osm",
           "address.number": "osm",
           "address.postalcode": "osm",
-          "address.city": "osm"
+          "address.city": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 08:30-13:00,17:00-18:30; Th 08:30-13:00,17:00-18:30; Fr 08:30-13:00,17:00-18:30; We 08:30-13:00,17:00-18:30; Mo 08:30-13:00,17:00-18:30; Sa 09:00-14:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -3587,19 +4183,25 @@
             "type": "osm",
             "id": "node/3168443846",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJC238YhgjRgwR_0qvv3_iUwk"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "Mo-Su,PH 09:00-17:00"
+          "raw": "Tu 11:30-20:00; Th 11:30-20:00; We 11:30-20:00; Mo 11:30-20:00; Sa 11:30-20:00; Su 11:30-20:00"
         },
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
-          "hours": "osm"
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -3628,7 +4230,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -3657,7 +4261,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -3678,14 +4284,28 @@
             "type": "osm",
             "id": "node/319070871",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "213758205194497955"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Mo,We-Fr 11:00-15:30,17:30-19:30; Tu,Sa 11:00-16:00"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -3715,7 +4335,9 @@
           "name": "osm"
         },
         "payment": {},
-        "osm_removed": true
+        "osm_removed": true,
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -3758,7 +4380,9 @@
           "payment.cards": "osm",
           "payment.contactless": "osm",
           "payment.girocard": "osm"
-        }
+        },
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -3787,7 +4411,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -3808,15 +4434,25 @@
             "type": "osm",
             "id": "node/3332977348",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJfb8i212fRwwRyZJO8JwTBMU"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 08:30-21:00; Th 08:30-21:00; Fr 08:30-21:00; We 08:30-21:00; Mo 08:30-21:00; Sa 08:30-21:00; Su 08:30-21:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -3849,7 +4485,9 @@
           "name": "osm",
           "hours": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -3870,6 +4508,10 @@
             "type": "osm",
             "id": "node/3558137725",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJoara6RvVQQwRklU60RhEdpk"
           }
         ],
         "created": "2026-10-19",
@@ -3881,7 +4523,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -3917,7 +4561,9 @@
           "address.number": "osm",
           "address.city": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -3938,6 +4584,14 @@
             "type": "osm",
             "id": "node/3683053261",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "15164186733465376907"
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJYaInwgCOagwRbId85BbVE5Y"
           }
         ],
         "created": "2026-10-19",
@@ -3946,7 +4600,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -3975,7 +4631,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4008,7 +4666,9 @@
           "name": "osm",
           "hours": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4036,7 +4696,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4057,15 +4719,25 @@
             "type": "osm",
             "id": "node/4010258589",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJG8TToCibQAwRpdMsl6nZhAc"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 10:00-17:00; Th 10:00-17:00; Fr 10:00-17:00; We 10:00-17:00; Mo 10:00-17:00; Sa 10:00-17:00; Su 09:00-22:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4106,7 +4778,9 @@
           "address.city": "osm",
           "hours": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4127,14 +4801,28 @@
             "type": "osm",
             "id": "node/4270457485",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "4033022954316211719"
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJpfVXBo-VQAwR6OcyxqV_4rM"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "hours": {
+          "raw": "Tu 09:00-21:00; Th 09:00-21:00; Fr 09:00-21:00; We 09:00-21:00; Mo 09:00-21:00; Sa 10:00-21:00"
+        },
+        "apple_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4162,7 +4850,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4187,18 +4877,28 @@
             "type": "osm",
             "id": "node/4279973627",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJiSqBZ1CXagwRy7pGJL79Ceo"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
           "address.street": "osm",
           "address.postalcode": "osm",
-          "address.city": "osm"
+          "address.city": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 08:00-22:00; Th 08:00-22:00; Fr 08:00-22:00; We 08:00-22:00; Mo 08:00-22:00; Sa 08:00-22:00; Su 08:00-22:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4219,14 +4919,24 @@
             "type": "osm",
             "id": "node/4282804302",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJ80XxZY-VQAwR93WAsQfheE4"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 09:30-21:30; Th 09:30-21:30; Fr 11:00-18:30; We 09:30-21:30; Mo 09:30-21:30; Sa 09:30-21:30; Su 11:00-18:30"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4254,7 +4964,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4275,6 +4987,10 @@
             "type": "osm",
             "id": "node/4282804362",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJU4ZcbI-VQAwRe3OUsbkOo_A"
           }
         ],
         "created": "2026-10-14",
@@ -4282,7 +4998,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4308,10 +5026,14 @@
             "type": "osm",
             "id": "node/4294055990",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "17270369388355950776"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
           "raw": "Mo-Su 08:30-22:00"
         },
@@ -4322,9 +5044,15 @@
           "address.number": "osm",
           "address.postalcode": "osm",
           "address.city": "osm",
-          "hours": "osm"
+          "hours": "apple",
+          "payment.cards": "apple",
+          "payment.contactless": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -4345,6 +5073,10 @@
             "type": "osm",
             "id": "node/4327269944",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJHevUWYWVQAwRh3BDBqmazhU"
           }
         ],
         "created": "2026-10-14",
@@ -4352,7 +5084,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4380,7 +5114,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4408,7 +5144,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4429,14 +5167,24 @@
             "type": "osm",
             "id": "node/4349895556",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJCc78opyVQAwRHuPRU756uTo"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 07:00-20:00; Th 07:00-20:00; Fr 07:00-20:00; We 07:00-20:00; Mo 07:00-20:00; Sa 08:00-14:00; Su 08:00-14:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4457,14 +5205,28 @@
             "type": "osm",
             "id": "node/4349996076",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "4429748276578695729"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Mo-Fr 07:30-19:00; Sa 09:00-14:00"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -4492,7 +5254,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4521,7 +5285,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4542,15 +5308,29 @@
             "type": "osm",
             "id": "node/4351230325",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "11524266977994132293"
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJzZ0HqJuVQAwRef_hF_LzyL0"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 09:00-13:30,16:30-20:00; Th 09:00-13:30,16:30-20:00; Fr 09:00-13:30,16:30-20:00; We 09:00-13:30,16:30-20:00; Mo 09:00-13:30,16:30-20:00; Sa 10:00-13:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4571,6 +5351,10 @@
             "type": "osm",
             "id": "node/4351230330",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJG4WrupuVQAwRiWR_UgkJFg8"
           }
         ],
         "created": "2026-10-19",
@@ -4579,7 +5363,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4607,7 +5393,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4635,7 +5423,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4656,15 +5446,25 @@
             "type": "osm",
             "id": "node/435361055",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJO3jORT-VQAwRS0fJlBlMnjY"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 09:00-01:00; Th 09:00-01:00; Fr 09:00-01:00; We 09:00-01:00; Mo 09:00-01:00; Sa 09:00-00:00; Su 09:00-01:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4692,7 +5492,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4720,7 +5522,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4748,7 +5552,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4777,7 +5583,9 @@
           "name": "osm"
         },
         "payment": {},
-        "osm_removed": true
+        "osm_removed": true,
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4806,7 +5614,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4835,7 +5645,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4864,7 +5676,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4892,7 +5706,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4920,7 +5736,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4941,14 +5759,24 @@
             "type": "osm",
             "id": "node/4377307254",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJDc5ZFp6VQAwRSbSrKi-tqnU"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 08:30-14:00,16:00-19:30; Th 08:30-14:00,16:00-19:30; Fr 08:30-14:00,16:00-19:30; We 08:30-14:00,16:00-19:30; Mo 08:30-14:00,16:00-19:30; Sa 09:00-13:30"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4969,14 +5797,24 @@
             "type": "osm",
             "id": "node/4377492219",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJZRAeZfaVQAwRsQGjVD3SskA"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 10:00-20:00; Th 10:00-20:00; Fr 10:00-20:00; We 10:00-20:00; Mo 10:00-20:00; Sa 10:00-20:00; Su 10:00-20:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -4997,6 +5835,10 @@
             "type": "osm",
             "id": "node/4377598797",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJORevD52VQAwRIdFLmZH0uwg"
           }
         ],
         "created": "2026-10-14",
@@ -5004,7 +5846,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -5036,7 +5880,9 @@
           "name": "osm",
           "hours": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -5057,15 +5903,25 @@
             "type": "osm",
             "id": "node/438753639",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJsZvHhkeVQAwRR51HqyxNh9A"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 10:15-15:00,17:00-21:30; Th 10:15-15:00,17:00-21:30; Fr 10:15-15:00,17:00-21:30; We 10:15-15:00,17:00-21:30; Mo 10:15-15:00,17:00-21:30; Sa 10:30-21:30"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -5086,6 +5942,10 @@
             "type": "osm",
             "id": "node/442406714",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJ_4zwQRaVQAwROUdvrwchA9Q"
           }
         ],
         "created": "2026-10-19",
@@ -5094,7 +5954,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -5115,14 +5977,29 @@
             "type": "osm",
             "id": "node/4453909902",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "6223073595639122233"
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJAanljXSVQAwRDEg9LY8UwEU"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "apple_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -5143,15 +6020,25 @@
             "type": "osm",
             "id": "node/4454055273",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJHR3o-j6VQAwRqFI0PaVpDLw"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-11-30",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
         "payment": {},
-        "osm_removed": true
+        "osm_removed": true,
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 09:00-21:00; Th 09:00-21:00; Fr 09:00-21:00; We 09:00-21:00; Mo 09:00-21:00; Sa 09:00-21:00; Su 10:00-14:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -5172,6 +6059,10 @@
             "type": "osm",
             "id": "node/447602392",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJ49wDm42VQAwR7dwbl2favbc"
           }
         ],
         "created": "2026-10-19",
@@ -5180,7 +6071,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -5204,6 +6097,10 @@
             "type": "osm",
             "id": "node/4558287246",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJDe_R-qmVQAwRTQipyflhMww"
           }
         ],
         "created": "2026-10-19",
@@ -5214,7 +6111,9 @@
           "address.street": "osm",
           "address.number": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -5237,16 +6136,30 @@
             "type": "osm",
             "id": "node/4559373956",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "16743196963698746974"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
-          "address.street": "osm"
+          "address.street": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Mo-Fr 08:00-14:00,17:00-20:00; Sa 08:00-14:00"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -5284,7 +6197,9 @@
           "address.number": "osm",
           "hours": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -5305,19 +6220,29 @@
             "type": "osm",
             "id": "node/4573520965",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "3951499876904266630"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "Mo-Su 08:00-14:30, 16:30-21:30"
+          "raw": "Mo-Su 08:00-21:30"
         },
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
-          "hours": "osm"
+          "hours": "apple",
+          "payment.cards": "apple",
+          "payment.contactless": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -5338,15 +6263,25 @@
             "type": "osm",
             "id": "node/4599335389",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJce4ioYTMQQwRiSsWVgTXKHI"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 08:00-22:00; Th 08:00-22:00; Fr 08:00-22:00; We 08:00-22:00; Mo 08:00-22:00; Sa 17:00-22:00; Su 17:00-22:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -5367,6 +6302,10 @@
             "type": "osm",
             "id": "node/4681612017",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJccTvKROVQAwRpq3_tCdL83E"
           }
         ],
         "created": "2026-10-19",
@@ -5375,7 +6314,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -5408,7 +6349,9 @@
           "address.street": "osm",
           "address.number": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -5437,7 +6380,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -5467,7 +6412,9 @@
           "name": "osm"
         },
         "payment": {},
-        "osm_removed": true
+        "osm_removed": true,
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -5495,7 +6442,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -5516,6 +6465,10 @@
             "type": "osm",
             "id": "node/5084299603",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJobsTY4yVQAwRuLZ7fbvwkDw"
           }
         ],
         "created": "2026-10-14",
@@ -5523,7 +6476,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -5544,6 +6499,10 @@
             "type": "osm",
             "id": "node/5084342984",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJTUM774yVQAwRzBbrD_eonhQ"
           }
         ],
         "created": "2026-10-14",
@@ -5551,7 +6510,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -5572,14 +6533,28 @@
             "type": "osm",
             "id": "node/5084432139",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "4170571220840237342"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Mo-Su 00:00-15:00,16:00-24:00"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -5600,6 +6575,10 @@
             "type": "osm",
             "id": "node/5084499811",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJfbGnPY2VQAwRVozp-bmOQcw"
           }
         ],
         "created": "2026-10-19",
@@ -5608,7 +6587,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -5637,7 +6618,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -5658,14 +6641,28 @@
             "type": "osm",
             "id": "node/5086545373",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "8878538925596622837"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Su 10:00-22:00; Mo-We 07:00-22:00; Th 07:00-23:30; Fr 07:00-24:00; Sa 00:00-00:30,10:00-21:30"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -5686,14 +6683,28 @@
             "type": "osm",
             "id": "node/5086545374",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "11470374710053742545"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Mo-Fr 08:00-18:30; Sa 09:00-12:30"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -5722,7 +6733,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -5751,7 +6764,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -5786,7 +6801,9 @@
           "address.number": "osm",
           "address.city": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -5815,7 +6832,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -5836,15 +6855,29 @@
             "type": "osm",
             "id": "node/5191404041",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "14291279429258529710"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Sa-Su 00:00-02:00,09:00-24:00; Mo-Fr 09:00-24:00"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -5865,6 +6898,10 @@
             "type": "osm",
             "id": "node/5191880218",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "10255381443121096178"
           }
         ],
         "created": "2026-10-14",
@@ -5872,7 +6909,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -5893,15 +6932,25 @@
             "type": "osm",
             "id": "node/5194555151",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJd22fCVmVQAwRqr9ZIMByQrU"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "bar",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 09:00-23:00; Th 09:00-23:00; Fr 09:00-23:00; Mo 09:00-23:00; Sa 09:00-23:00; Su 11:00-00:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -5929,7 +6978,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -5950,6 +7001,10 @@
             "type": "osm",
             "id": "node/5198675192",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJe4TeXACVQAwRwbcHOl1OWL8"
           }
         ],
         "created": "2026-10-19",
@@ -5958,7 +7013,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -5979,16 +7036,30 @@
             "type": "osm",
             "id": "node/5204750214",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "16609171768243351735"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-11-23",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {},
-        "osm_removed": true
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "osm_removed": true,
+        "hours": {
+          "raw": "Mo-Sa 09:00-21:30"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -6009,15 +7080,29 @@
             "type": "osm",
             "id": "node/5204855192",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "14025548190552637902"
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJCYhNYhOVQAwRN1qP2ZCceok"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 09:00-21:00; Th 09:00-21:00; Fr 09:00-21:00; We 09:00-21:00; Mo 09:00-21:00; Sa 09:00-21:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -6038,6 +7123,10 @@
             "type": "osm",
             "id": "node/5206496776",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJX_5IdBOVQAwRBUoiuEt10_k"
           }
         ],
         "created": "2026-10-14",
@@ -6045,7 +7134,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -6066,14 +7157,24 @@
             "type": "osm",
             "id": "node/5206553484",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJexydAROVQAwRHw6OgxhCqc4"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 07:00-21:30; Th 07:00-21:30; Fr 07:00-21:30; We 07:00-21:30; Mo 07:00-21:30; Sa 07:00-21:30; Su 07:00-21:30"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -6094,6 +7195,10 @@
             "type": "osm",
             "id": "node/5214997519",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJAQAAQHOVQAwRqHHXvt_kFnc"
           }
         ],
         "created": "2026-10-14",
@@ -6101,7 +7206,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -6122,19 +7229,25 @@
             "type": "osm",
             "id": "node/5222288079",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJL-4t9HWVQAwRRHhGrzJ9z-8"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "Mo-Fr 09:00-22:30; Sa-Su 10:00-22:30"
+          "raw": "Tu 09:00-23:00; Th 09:00-23:00; Fr 09:00-23:30; We 09:00-23:00; Mo 09:00-23:00; Sa 17:30-23:30; Su 09:30-23:00"
         },
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
-          "hours": "osm"
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -6162,7 +7275,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -6183,15 +7298,25 @@
             "type": "osm",
             "id": "node/5233366607",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJ4-KVF9WVQAwR7JArOB57dgQ"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 10:00-15:00,16:30-21:00; Th 10:00-15:00,16:30-21:30; Fr 10:00-15:00,16:30-21:30; We 10:00-15:00,16:30-21:30; Mo 10:00-15:00,16:30-21:30; Sa 11:00-23:00; Su 11:00-20:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -6215,12 +7340,16 @@
             "type": "osm",
             "id": "node/5245885422",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "3079526644620239687"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "Mo-Fr 10:00-17:00"
+          "raw": "Mo-Su 09:00-18:00"
         },
         "tags": [
           "barrierefrei"
@@ -6229,9 +7358,15 @@
           "name": "osm",
           "address.street": "osm",
           "address.postalcode": "osm",
-          "hours": "osm"
+          "hours": "apple",
+          "payment.cards": "apple",
+          "payment.contactless": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -6252,6 +7387,10 @@
             "type": "osm",
             "id": "node/5254458152",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJL9fQ9haVQAwRW8yWoEHWVUI"
           }
         ],
         "created": "2026-10-19",
@@ -6260,7 +7399,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -6288,7 +7429,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -6309,15 +7452,29 @@
             "type": "osm",
             "id": "node/5254458215",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "15829040505358192420"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Tu-Su 09:00-24:00; Mo 00:00-01:00,09:00-24:00"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -6338,19 +7495,29 @@
             "type": "osm",
             "id": "node/5341648817",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "9605699417652283929"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "Mo-Su 07:00-22:30"
+          "raw": "Mo-Su 07:00-22:00"
         },
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
-          "hours": "osm"
+          "hours": "apple",
+          "payment.cards": "apple",
+          "payment.contactless": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -6379,7 +7546,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -6400,6 +7569,14 @@
             "type": "osm",
             "id": "node/5343576754",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "4191408077554511896"
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJT_3HXRaVQAwR15tHNNZnJdY"
           }
         ],
         "created": "2026-10-19",
@@ -6408,7 +7585,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -6429,19 +7608,29 @@
             "type": "osm",
             "id": "node/5368528847",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "3819788115699188297"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "Mo-Th 08:45-13:45,17:00-20:30; Sa,Su 09:00-14:00; Fr 08:30-13:30,17:00-20:30"
+          "raw": "Su 09:00-14:00; Mo-Fr 08:30-13:30,17:00-20:00; Sa 08:30-13:30,17:00-20:30"
         },
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
-          "hours": "osm"
+          "hours": "apple",
+          "payment.cards": "apple",
+          "payment.contactless": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -6470,7 +7659,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -6498,7 +7689,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -6519,14 +7712,28 @@
             "type": "osm",
             "id": "node/5407840401",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "11780246449068710253"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Fr-Su 10:00-22:00; Mo-Th 07:30-22:00"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -6547,14 +7754,24 @@
             "type": "osm",
             "id": "node/5408171259",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJVVVFihCVQAwR2rGELY_4rrI"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 08:00-14:00,16:00-20:00; Th 08:00-14:00,16:00-20:00; Fr 08:00-14:00,16:00-20:00; We 08:00-14:00,16:00-20:00; Mo 08:00-14:00,16:00-20:00; Su 08:00-14:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -6575,14 +7792,24 @@
             "type": "osm",
             "id": "node/5408171306",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJX_GDOoKVQAwR8ZyNp8d9l_Y"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 08:00-13:00,17:00-20:00; Th 08:00-13:00,17:00-20:00; Fr 08:00-13:00,17:00-20:00; We 08:00-13:00; Mo 08:00-13:00,17:00-20:00; Sa 09:00-13:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -6603,15 +7830,25 @@
             "type": "osm",
             "id": "node/5408171724",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJwZOuJxGVQAwRnYiudN4znPs"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 07:30-00:00; Th 07:30-00:00; Fr 07:30-01:00; We 07:30-00:00; Mo 07:30-00:00; Sa 08:00-01:00; Su 08:00-00:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -6639,7 +7876,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -6690,7 +7929,8 @@
           "payment.cards": "osm",
           "payment.contactless": "osm",
           "payment.girocard": "osm"
-        }
+        },
+        "apple_id_attempted": "2027-01-01"
       }
     },
     {
@@ -6711,6 +7951,10 @@
             "type": "osm",
             "id": "node/5457624670",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJyfjsRhqVQAwRxrvTSOmfwgg"
           }
         ],
         "created": "2026-10-14",
@@ -6718,7 +7962,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -6746,7 +7992,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -6767,15 +8015,25 @@
             "type": "osm",
             "id": "node/5457625182",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJKfi3nBCVQAwRvxAIJN1qQO4"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 08:30-13:00,15:30-19:00; Th 08:30-13:00,15:30-19:00; Fr 08:30-13:00,15:30-19:00; We 08:30-13:00,15:30-19:00; Mo 08:30-13:00,15:30-19:00; Sa 08:30-13:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -6796,15 +8054,29 @@
             "type": "osm",
             "id": "node/5457625183",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "10123505673097301260"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Mo-Su 09:30-24:00"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -6825,6 +8097,10 @@
             "type": "osm",
             "id": "node/5462677249",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJPxe5uhuVQAwRDc62ob2NRdE"
           }
         ],
         "created": "2026-10-19",
@@ -6833,7 +8109,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -6854,6 +8132,10 @@
             "type": "osm",
             "id": "node/5462981810",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJW4Jv4BqVQAwRDPym_bg4G3c"
           }
         ],
         "created": "2026-10-14",
@@ -6861,7 +8143,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -6882,19 +8166,29 @@
             "type": "osm",
             "id": "node/5579337853",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "16385549448223438032"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "Mo-Tu,Th-Su 07:00-15:00,18:00-23:00; We 07:00-15:00"
+          "raw": "Mo-Tu,Th-Su 07:00-13:00,18:00-23:00"
         },
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
-          "hours": "osm"
+          "hours": "apple",
+          "payment.cards": "apple",
+          "payment.contactless": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -6932,7 +8226,9 @@
           "payment.cards": "osm",
           "payment.contactless": "osm",
           "payment.girocard": "osm"
-        }
+        },
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -6953,19 +8249,25 @@
             "type": "osm",
             "id": "node/5583152323",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJZf-xJI6VQAwRKDICbRLpad4"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "Mo-Sa 09:00-21:00"
+          "raw": "Tu 09:00-21:00; Th 09:00-21:00; Fr 09:00-21:00; We 09:00-21:00; Mo 09:00-21:00; Sa 09:00-21:00"
         },
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
-          "hours": "osm"
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -6993,7 +8295,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -7014,14 +8318,28 @@
             "type": "osm",
             "id": "node/5588430175",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "9417919699980970658"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Mo-Su 08:30-14:00"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -7042,15 +8360,29 @@
             "type": "osm",
             "id": "node/5598413126",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "6574412903940279042"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Mo-Fr 09:00-21:30; Sa 09:00-21:00; Su 10:00-14:00"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -7079,7 +8411,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -7108,7 +8442,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -7140,7 +8476,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -7169,7 +8507,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -7204,7 +8544,9 @@
           "name": "osm",
           "hours": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -7225,15 +8567,29 @@
             "type": "osm",
             "id": "node/5792895685",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "14365340172465737590"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Sa-Su 10:30-19:30; Mo-Fr 08:00-20:00"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -7261,7 +8617,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -7290,7 +8648,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -7311,15 +8671,29 @@
             "type": "osm",
             "id": "node/5814779820",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "11525657224752582731"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Mo-Fr 09:00-14:00; Sa-Su 09:00-13:00"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -7340,17 +8714,31 @@
             "type": "osm",
             "id": "node/5881087353",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "14064819947395336705"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "tags": [
           "barrierefrei"
         ],
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Mo-Su 00:00-24:00"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -7371,14 +8759,24 @@
             "type": "osm",
             "id": "node/5885126594",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJeYOADgD3awwRJFMVeHwRjUk"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 09:30-13:30; Th 09:30-13:30; Fr 09:30-13:30; We 09:30-13:30; Mo 09:30-13:30; Sa 09:30-13:30; Su 09:30-13:30"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -7399,15 +8797,30 @@
             "type": "osm",
             "id": "node/5916626397",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "15229201389191845096"
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJQ_loj0eVQAwRWxRqFSgrLmY"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "apple_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -7428,18 +8841,28 @@
             "type": "osm",
             "id": "node/5916626410",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "16319252337707742016"
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJEbtohkeVQAwRt3WA_YGkMCo"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "Mo-Fr 07:00-22:00; Sa 08:30-22:00; Su,PH 09:00-21:30"
+          "raw": "Tu 08:30-21:30; Th 08:30-21:30; Fr 08:30-22:00; We 08:30-21:30; Mo 08:30-21:30; Sa 08:30-22:00; Su 09:00-21:30"
         },
         "sources_by_field": {
           "name": "osm",
-          "hours": "osm"
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -7468,7 +8891,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -7489,6 +8914,10 @@
             "type": "osm",
             "id": "node/5937571516",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJEx5agFhhagwRl8K-M_RQUlk"
           }
         ],
         "created": "2026-10-19",
@@ -7497,7 +8926,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -7518,14 +8949,28 @@
             "type": "osm",
             "id": "node/5970209127",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "5994012951918368653"
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJJ0h69pbNQQwRFfQTd3RkUZ4"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 08:00-23:00; Th 08:00-23:00; Fr 08:00-23:00; We 08:00-23:00; Mo 08:00-23:00; Sa 08:00-23:00; Su 08:00-23:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -7546,14 +8991,24 @@
             "type": "osm",
             "id": "node/6028321395",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJ__-Trz3NQQwRNt47XaZ4Kns"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 08:30-13:00,17:00-20:00; Th 08:30-13:00,17:00-20:00; Fr 08:30-13:00,17:00-20:00; We 08:30-13:00,17:00-20:00; Mo 08:30-13:00,17:00-20:00; Sa 09:00-13:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -7574,6 +9029,10 @@
             "type": "osm",
             "id": "node/6095541285",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJ98igOgCBQAwRGBShdbimrtM"
           }
         ],
         "created": "2026-10-19",
@@ -7582,7 +9041,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -7603,15 +9064,29 @@
             "type": "osm",
             "id": "node/6103651640",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "864819390471922781"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Mo-Fr 08:00-20:00"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -7632,15 +9107,29 @@
             "type": "osm",
             "id": "node/6109415253",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "9260171661496297454"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Mo-Su 09:00-19:30"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -7661,6 +9150,10 @@
             "type": "osm",
             "id": "node/6109415257",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJe7kNEgCBQAwR-Qrbs3Snr_8"
           }
         ],
         "created": "2026-10-19",
@@ -7669,7 +9162,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -7698,7 +9193,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -7728,7 +9225,9 @@
           "name": "osm"
         },
         "payment": {},
-        "osm_removed": true
+        "osm_removed": true,
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -7757,7 +9256,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -7786,7 +9287,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -7807,14 +9310,24 @@
             "type": "osm",
             "id": "node/613617847",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJ7xIzXdRiPwwRHVMsn54WujE"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 09:00-17:00; Th 09:00-17:00; Fr 09:00-17:00; We 09:00-17:00; Mo 09:00-17:00; Sa 09:00-17:00; Su 09:00-17:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -7835,14 +9348,28 @@
             "type": "osm",
             "id": "node/613619073",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "14156080586986185711"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Mo-Su 10:30-18:30"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -7863,14 +9390,31 @@
             "type": "osm",
             "id": "node/613619074",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJX9Q2g9diPwwRdxtoE4dXS8Q"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "google",
+          "payment.contactless": "google",
+          "payment.girocard": "google",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes",
+          "girocard": "yes"
+        },
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 10:30-18:30; Th 10:30-18:30; Fr 10:30-18:30; We 10:30-18:30; Mo 10:30-18:30; Sa 10:30-18:30; Su 10:30-18:30"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -7898,7 +9442,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -7929,7 +9475,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -7950,15 +9498,25 @@
             "type": "osm",
             "id": "node/6241504079",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJ36OOa0iVQAwRg0_necjqIQg"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 09:00-21:00; Th 09:00-13:30,17:00-21:00; Mo 09:00-13:30,17:00-21:00; Sa 09:00-13:30,17:00-21:00; Su 09:00-13:30,17:00-21:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -7979,15 +9537,29 @@
             "type": "osm",
             "id": "node/6332135276",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "4307571847091079861"
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJF4w_uh8_RgwRQVQnYUkCiLw"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "hours": {
+          "raw": "Tu 09:30-15:00; Th 09:30-15:00; Fr 09:30-15:00; We 09:30-15:00; Mo 09:30-15:00; Sa 09:30-15:00"
+        },
+        "apple_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -8008,15 +9580,25 @@
             "type": "osm",
             "id": "node/6350193567",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJ01Prw6abagwRXqHW07Mzhs0"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 06:45-13:30,16:30-19:00; Th 06:45-13:30,16:30-19:00; Fr 06:45-13:30,16:30-19:00; We 06:45-13:30,16:30-19:00; Mo 06:45-13:30,16:30-19:00; Sa 07:00-14:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -8048,7 +9630,9 @@
           "name": "osm",
           "hours": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -8069,15 +9653,29 @@
             "type": "osm",
             "id": "node/6379503029",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "4727270420473663380"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Mo-Sa 07:00-21:30; Su 07:00-15:00"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -8109,7 +9707,9 @@
           "name": "osm",
           "hours": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -8130,6 +9730,10 @@
             "type": "osm",
             "id": "node/6699836339",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "3136384443947583252"
           }
         ],
         "created": "2026-10-19",
@@ -8175,18 +9779,28 @@
             "type": "osm",
             "id": "node/6720558089",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "18324710167390113501"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "Mo-Th 07:30-22:30; Fr 07:30-23:30; Sa 09:00-23:30; PH,Su 09:00-22:30"
+          "raw": "Mo,We-Th,Su 09:00-22:00; Tu 08:00-22:00; Fr-Sa 09:00-23:00"
         },
         "sources_by_field": {
           "name": "osm",
-          "hours": "osm"
+          "hours": "apple",
+          "payment.cards": "apple",
+          "payment.contactless": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -8215,7 +9829,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -8244,7 +9860,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -8265,19 +9883,29 @@
             "type": "osm",
             "id": "node/6806654351",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "9281611971701756056"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "Mo-Fr 08:30-15:30,17:30-22:00; PH,Sa,Su 09:00-15:00; Sa,Su 18:00-22:00"
+          "raw": "Mo-Fr 08:00-15:00,17:00-22:00; Sa-Su 09:00-22:00"
         },
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
-          "hours": "osm"
+          "hours": "apple",
+          "payment.cards": "apple",
+          "payment.contactless": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -8306,7 +9934,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -8335,7 +9965,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -8365,7 +9997,9 @@
           "name": "osm"
         },
         "payment": {},
-        "osm_removed": true
+        "osm_removed": true,
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -8386,20 +10020,26 @@
             "type": "osm",
             "id": "node/7006224778",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJl7udVtXPQQwRQN5mhGM5UOI"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-10-26",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "Sep-Jun: Mo-Sa 08:30-21:00; Sep-Jun: Su 08:30-14:00; PH 08:30-14:00; Jul-Aug: Mo-Su 08:30-21:00"
+          "raw": "Tu 08:30-21:00; Th 08:30-21:00; Fr 08:30-21:00; We 08:30-21:00; Mo 08:30-21:00; Sa 08:30-21:00; Su 08:30-21:00"
         },
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
-          "hours": "osm"
+          "hours": "google"
         },
         "payment": {},
-        "osm_removed": true
+        "osm_removed": true,
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -8420,19 +10060,25 @@
             "type": "osm",
             "id": "node/7139289749",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJf84Dx8pdawwRR4QRk2K5nYM"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "Mo-We,Su 08:00-22:00; Th-Sa 08:00-23:00; PH 09:00-22:00"
+          "raw": "Tu 08:00-22:00; Th 08:00-22:00; Fr 08:00-22:00; We 08:00-22:00; Mo 08:00-22:00; Sa 08:00-15:00,16:00-22:00; Su 08:00-15:00,16:00-22:00"
         },
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
-          "hours": "osm"
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -8453,15 +10099,25 @@
             "type": "osm",
             "id": "node/7149231035",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJ0agEfHSXagwR7AVSLbYqpTo"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 08:00-00:00; Th 08:00-00:00; Fr 08:00-00:00; We 08:00-00:00; Mo 08:00-00:00; Sa 08:00-00:00; Su 08:00-00:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -8490,7 +10146,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -8519,7 +10177,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -8540,15 +10200,29 @@
             "type": "osm",
             "id": "node/7153541625",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "1039479562939607869"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Mo-Su 08:00-24:00"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -8569,6 +10243,10 @@
             "type": "osm",
             "id": "node/7245962700",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJBQ9Nt2-HQAwRkXjkTaB0zjE"
           }
         ],
         "created": "2026-10-19",
@@ -8577,7 +10255,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -8601,6 +10281,10 @@
             "type": "osm",
             "id": "node/7261853705",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJGUC-R6-bQAwRWDga-OpZ_eg"
           }
         ],
         "created": "2026-10-19",
@@ -8615,7 +10299,9 @@
           "address.number": "osm",
           "hours": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -8644,7 +10330,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -8665,6 +10353,10 @@
             "type": "osm",
             "id": "node/7741397582",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJIW3_a0aVQAwRuba9AeOXM-0"
           }
         ],
         "created": "2026-10-14",
@@ -8672,7 +10364,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -8693,6 +10387,10 @@
             "type": "osm",
             "id": "node/7746830282",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJuQYInEWVQAwRVpsAEvAJlec"
           }
         ],
         "created": "2026-10-14",
@@ -8700,7 +10398,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -8728,7 +10428,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -8751,20 +10453,26 @@
             "type": "osm",
             "id": "node/790196521",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJxQ78P775awwRZQaSWXB2dXw"
           }
         ],
         "created": "2026-12-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "Mo-Fr 09:00-14:15,17:00-19:00; Sa 09:00-16:00"
+          "raw": "Tu 09:00-14:15,17:00-19:00; Th 09:00-14:15,17:00-19:00; Fr 09:00-14:15,17:00-19:00; We 09:00-14:15,17:00-19:00; Mo 09:00-14:15,17:00-19:00; Sa 09:00-16:00"
         },
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
           "address.number": "osm",
-          "hours": "osm"
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -8792,7 +10500,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -8813,15 +10523,25 @@
             "type": "osm",
             "id": "node/813566707",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJVZbLqQvTQQwRpyRgBdCqM78"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 08:30-14:00,17:00-20:00; Th 08:30-14:00,17:00-20:00; Fr 08:30-14:00,17:00-20:00; We 08:30-14:00,17:00-20:00; Mo 08:30-14:00,17:00-20:00; Sa 08:30-14:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -8860,7 +10580,9 @@
           "address.city": "osm",
           "hours": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -8889,7 +10611,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -8910,15 +10634,29 @@
             "type": "osm",
             "id": "node/8207134146",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "7923440423184037053"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Mo-Fr 08:00-21:00; Sa 09:00-15:00"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -8939,19 +10677,25 @@
             "type": "osm",
             "id": "node/8232356674",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJM4DQ34GfagwR8h_pUQIpNxg"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "Mo-Sa 08:30-14:00, 16:30-20:30"
+          "raw": "Tu 08:00-14:00,16:30-20:30; Th 08:00-14:00,16:30-20:30; Fr 08:00-14:00,16:30-20:30; We 08:00-14:00,16:30-20:30; Mo 08:00-14:00,16:30-20:30; Sa 08:00-14:00,16:30-20:30"
         },
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
-          "hours": "osm"
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -8989,7 +10733,9 @@
           "payment.cards": "osm",
           "payment.contactless": "osm",
           "payment.girocard": "osm"
-        }
+        },
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -9017,7 +10763,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -9038,19 +10786,25 @@
             "type": "osm",
             "id": "node/8589542438",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJuxu3dnlcawwRzORB4Is5B9Q"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "Mo-Fr 09:00-14:00,17:30-20:30; Sa-Su 09:00-14:30,17:30-20:30"
+          "raw": "Tu 09:30-14:00,17:30-20:30; Th 09:30-14:00,17:30-20:30; Fr 09:30-14:00,17:30-20:30; We 09:30-14:00,17:30-20:30; Mo 09:30-14:00,17:30-20:30; Sa 09:30-14:00,17:30-20:30; Su 09:30-14:00,17:30-20:30"
         },
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
-          "hours": "osm"
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -9071,15 +10825,29 @@
             "type": "osm",
             "id": "node/8711913580",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "13274520189822334281"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Su 08:00-14:00; Mo-Sa 08:00-14:00,17:00-21:00"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -9107,7 +10875,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -9128,6 +10898,10 @@
             "type": "osm",
             "id": "node/886089133",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJZYyw5zF_agwRqACjuTdbzyw"
           }
         ],
         "created": "2026-10-19",
@@ -9140,7 +10914,9 @@
           "name": "osm",
           "hours": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -9168,7 +10944,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -9189,14 +10967,24 @@
             "type": "osm",
             "id": "node/8888255512",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJA5JJt4HMQQwR1BKSF0C9mLI"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 07:00-13:00,16:30-19:30; Th 07:00-13:00,16:30-19:30; Fr 08:00-13:00,16:30-19:30; We 08:00-13:00,16:30-19:30; Mo 07:00-13:00,16:30-19:30; Sa 08:00-13:00,16:30-20:00; Su 08:00-13:00,16:30-19:30"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -9224,7 +11012,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -9245,10 +11035,14 @@
             "type": "osm",
             "id": "node/8996392503",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJBVZ1SNMnRgwRjws2N_z6bVk"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "payment": {
           "cash": "yes",
           "cards": "unknown",
@@ -9260,8 +11054,14 @@
           "payment.cash": "osm",
           "payment.cards": "osm",
           "payment.contactless": "osm",
-          "payment.girocard": "osm"
-        }
+          "payment.girocard": "osm",
+          "hours": "google"
+        },
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 06:00-22:00; Th 06:00-22:00; Fr 06:00-22:00; We 06:00-22:00; Mo 06:00-22:00; Sa 06:00-22:00; Su 06:00-22:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -9282,14 +11082,24 @@
             "type": "osm",
             "id": "node/8997152071",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJ____v1B9PwwRiQa_gAtQqV8"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 10:00-22:00; Th 10:00-22:00; Fr 10:00-22:00; We 10:00-22:00; Mo 10:00-22:00; Sa 10:00-22:00; Su 10:00-22:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -9317,7 +11127,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -9345,7 +11157,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -9373,7 +11187,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -9394,6 +11210,10 @@
             "type": "osm",
             "id": "node/9094086482",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJ2VfAGEnLQQwReZ5lz-xJVa4"
           }
         ],
         "created": "2026-10-14",
@@ -9401,7 +11221,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -9426,6 +11248,10 @@
             "type": "osm",
             "id": "node/9138485108",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "15873996210472327415"
           }
         ],
         "created": "2026-10-19",
@@ -9471,17 +11297,27 @@
             "type": "osm",
             "id": "node/922478228",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJD7QpXmLLQQwRtVgLYzNjx50"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "tags": [
           "barrierefrei"
         ],
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 07:00-19:00; Th 07:00-19:00; Fr 07:00-19:00; We 07:00-19:00; Mo 07:00-19:00; Su 10:00-14:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -9502,17 +11338,27 @@
             "type": "osm",
             "id": "node/9318248413",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJNXsJeGzPQQwRB9HtCq_o6Io"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "tags": [
           "barrierefrei"
         ],
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 08:30-20:00; Th 08:30-20:00; Fr 08:30-20:00; We 08:30-20:00; Mo 08:30-20:00; Sa 08:30-20:00; Su 08:30-20:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -9541,7 +11387,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -9562,14 +11410,18 @@
             "type": "osm",
             "id": "node/9461104095",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "16207628618916091870"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "payment": {
           "cash": "yes",
           "cards": "yes",
-          "contactless": "unknown",
+          "contactless": "yes",
           "girocard": "unknown"
         },
         "kind": "convenience",
@@ -9577,9 +11429,14 @@
           "name": "osm",
           "payment.cash": "osm",
           "payment.cards": "osm",
-          "payment.contactless": "osm",
-          "payment.girocard": "osm"
-        }
+          "payment.contactless": "apple",
+          "payment.girocard": "osm",
+          "hours": "apple"
+        },
+        "hours": {
+          "raw": "Sa-Su 07:00-21:00; Mo-Fr 06:30-21:00"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -9612,7 +11469,9 @@
           "name": "osm",
           "hours": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -9633,19 +11492,29 @@
             "type": "osm",
             "id": "node/9585009547",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "3247578269802163805"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "24/7"
+          "raw": "Mo-Su 00:00-24:00"
         },
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
-          "hours": "osm"
+          "hours": "apple",
+          "payment.cards": "apple",
+          "payment.contactless": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -9666,19 +11535,29 @@
             "type": "osm",
             "id": "node/9699794727",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "16007667470349358458"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "Su off"
+          "raw": "Sa-Su 09:00-22:00; Mo-Fr 07:00-22:00"
         },
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
-          "hours": "osm"
+          "hours": "apple",
+          "payment.cards": "apple",
+          "payment.contactless": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -9699,15 +11578,29 @@
             "type": "osm",
             "id": "node/9699795033",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "10969533966360766227"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "kind": "convenience",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Mo-Fr 08:00-23:00; Sa-Su 09:00-23:00"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -9728,19 +11621,25 @@
             "type": "osm",
             "id": "node/9699799668",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJR0vE-cEnRgwRDvz76qExxj0"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "Mo-Sa 10:00-23:00; Su,PH 12:00-22:00"
+          "raw": "Tu 09:00-15:30,17:00-22:30; Th 09:00-15:30,17:00-22:30; Fr 09:00-15:30,17:00-22:30; We 09:00-15:30,17:00-22:30; Mo 09:00-15:30,17:00-22:30; Sa 09:00-15:00,17:00-23:00; Su 09:00-15:00,17:00-23:00"
         },
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
-          "hours": "osm"
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -9773,7 +11672,9 @@
           "name": "osm",
           "hours": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -9805,7 +11706,9 @@
           "name": "osm",
           "hours": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -9834,7 +11737,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -9862,7 +11767,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -9883,17 +11790,31 @@
             "type": "osm",
             "id": "way/1175257315",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "1448624620765314390"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "tags": [
           "draussen"
         ],
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "payment.cards": "apple",
+          "payment.contactless": "apple",
+          "hours": "apple"
         },
-        "payment": {}
+        "payment": {
+          "cards": "yes",
+          "contactless": "yes"
+        },
+        "hours": {
+          "raw": "Tu-Sa 20:00-24:00"
+        },
+        "apple_attempted": "2027-01-01"
       }
     },
     {
@@ -9935,7 +11856,9 @@
           "payment.cards": "osm",
           "payment.contactless": "osm",
           "payment.girocard": "osm"
-        }
+        },
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -9956,14 +11879,24 @@
             "type": "osm",
             "id": "way/1270707755",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJK8ZOW-hiPwwRoFm0oTFFCkA"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 09:00-17:00; Th 09:00-17:00; Fr 09:00-17:00; We 09:00-17:00; Mo 09:00-17:00; Sa 09:00-17:00; Su 09:00-17:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -9984,19 +11917,25 @@
             "type": "osm",
             "id": "way/133463059",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJC-G3WyihbAwRL-0LxrznhuQ"
           }
         ],
         "created": "2026-10-19",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "hours": {
-          "raw": "Mo-Sa 08:00-14:00,17:00-19:30; Su 09:00-12:30"
+          "raw": "Tu 09:20-14:20,17:20-21:00; Th 09:20-14:20,17:20-21:00; Fr 09:20-14:20,17:20-21:00; We 09:20-14:20,17:20-21:00; Mo 09:20-14:20,17:20-21:00; Sa 09:20-14:20,17:20-21:00; Su 09:30-14:30"
         },
         "kind": "convenience",
         "sources_by_field": {
           "name": "osm",
-          "hours": "osm"
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -10025,7 +11964,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -10046,6 +11987,14 @@
             "type": "osm",
             "id": "way/455701342",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "15936183441842832646"
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJ5cPiC_FjagwR9hb141LMBIY"
           }
         ],
         "created": "2026-10-19",
@@ -10054,7 +12003,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -10082,7 +12033,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -10110,7 +12063,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -10138,7 +12093,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -10166,7 +12123,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -10187,6 +12146,10 @@
             "type": "osm",
             "id": "way/586050262",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "405966392780923906"
           }
         ],
         "created": "2026-10-14",
@@ -10194,7 +12157,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -10215,6 +12180,10 @@
             "type": "osm",
             "id": "way/664451863",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJObVNqILMQQwRBE7Brd8pSQs"
           }
         ],
         "created": "2026-10-14",
@@ -10222,7 +12191,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -10250,7 +12221,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -10271,14 +12244,28 @@
             "type": "osm",
             "id": "way/972699047",
             "version": 0
+          },
+          {
+            "type": "apple",
+            "id": "4560886658413713711"
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJ28e6llJ9PwwRH8eNdXOGPZ8"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "hours": {
+          "raw": "Tu 08:00-20:00; Th 08:00-20:00; Fr 08:00-20:00; We 08:00-20:00; Mo 08:00-20:00; Sa 07:30-13:00"
+        },
+        "apple_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -10299,14 +12286,24 @@
             "type": "osm",
             "id": "way/985826468",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJBboCFQBjPwwREbLD2Wq3zaM"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 10:00-17:30; Th 10:00-17:30; Fr 10:00-17:30; We 10:00-17:30; Mo 10:00-17:30; Sa 10:00-17:30; Su 10:00-17:30"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -10327,14 +12324,24 @@
             "type": "osm",
             "id": "way/985826469",
             "version": 0
+          },
+          {
+            "type": "gmaps",
+            "id": "ChIJK8ZOW-hiPwwRoFm0oTFFCkA"
           }
         ],
         "created": "2026-10-14",
-        "updated": "2026-12-28",
+        "updated": "2027-01-01",
         "sources_by_field": {
-          "name": "osm"
+          "name": "osm",
+          "hours": "google"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "hours": {
+          "raw": "Tu 09:00-17:00; Th 09:00-17:00; Fr 09:00-17:00; We 09:00-17:00; Mo 09:00-17:00; Sa 09:00-17:00; Su 09:00-17:00"
+        },
+        "google_attempted": "2027-01-01"
       }
     },
     {
@@ -10362,7 +12369,9 @@
         "sources_by_field": {
           "name": "osm"
         },
-        "payment": {}
+        "payment": {},
+        "apple_id_attempted": "2027-01-01",
+        "google_attempted": "2027-01-01"
       }
     }
   ]
